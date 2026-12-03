@@ -1,0 +1,16 @@
+/interface bridge print brief without-paging
+[admin@MikroTik] > /interface bridge print brief without-paging
+Flags: X - disabled, R - running 
+ #   NAME                                            MTU ACTUAL-MTU L2MTU
+ 0 R ;;; defconf
+     bridge                                         auto       1500  1592
+ 1 R bridge70                                       auto       1500  1592
+ 2 R bridge71                                       auto       1500  1592
+[admin@MikroTik] > /interface bridge port print brief without-paging where
+ bridge!=bridge] > /interface bridge port print brief without-paging where bridge!=bridge
+Flags: X - disabled, I - inactive, D - dynamic, H - hw-offload 
+ #     INTERFACE  BRIDGE     HW  PVID PR  PATH-COST INTERNA...    HORIZON
+ 0     ether14    bridge70   yes    1 0x         10         10       none
+ 1     ether18    bridge70   yes    1 0x         10         10       none
+ 2     ether24    bridge71   yes    1 0x         10         10       none
+[admin@MikroTik] > 

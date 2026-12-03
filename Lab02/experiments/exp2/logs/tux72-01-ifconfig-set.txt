@@ -1,0 +1,1 @@
+netedu@tux72:~$ sudo ifconfig if_e1 172.16.71.1/24 up; sleep 4

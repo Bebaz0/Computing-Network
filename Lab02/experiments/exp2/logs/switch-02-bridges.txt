@@ -1,0 +1,25 @@
+/interface bridge port remove [find bridge=bridge70]
+[admin@MikroTik] > /interface bridge port remove [find bridge=bridge70]
+[admin@MikroTik] > /interface bridge port remove [find bridge=bridge71]
+[admin@MikroTik] > /interface bridge port remove [find bridge=bridge71]
+[admin@MikroTik] > /interface bridge remove [find name=bridge70]
+[admin@MikroTik] > /interface bridge remove [find name=bridge70]
+[admin@MikroTik] > /interface bridge remove [find name=bridge71]
+[admin@MikroTik] > /interface bridge remove [find name=bridge71]
+[admin@MikroTik] > /interface bridge add name=bridge70
+[admin@MikroTik] > /interface bridge add name=bridge70
+[admin@MikroTik] > /interface bridge add name=bridge71
+[admin@MikroTik] > /interface bridge add name=bridge71
+[admin@MikroTik] > /interface bridge port remove [find interface=ether14]
+[admin@MikroTik] > /interface bridge port remove [find interface=ether14]
+[admin@MikroTik] > /interface bridge port remove [find interface=ether18]
+[admin@MikroTik] > /interface bridge port remove [find interface=ether18]
+[admin@MikroTik] > /interface bridge port remove [find interface=ether24]
+[admin@MikroTik] > /interface bridge port remove [find interface=ether24]
+[admin@MikroTik] > /interface bridge port add bridge=bridge70 interface=et
+her14n@MikroTik] > /interface bridge port add bridge=bridge70 interface=ether14
+[admin@MikroTik] > /interface bridge port add bridge=bridge70 interface=et
+her18n@MikroTik] > /interface bridge port add bridge=bridge70 interface=ether18
+[admin@MikroTik] > /interface bridge port add bridge=bridge71 interface=et
+her24n@MikroTik] > /interface bridge port add bridge=bridge71 interface=ether24
+[admin@MikroTik] > 

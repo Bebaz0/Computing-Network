@@ -1,0 +1,20 @@
+[admin@MikroTik] > (remove leftover bridges from previous groups)
+[admin@MikroTik] > /interface bridge port remove [find bridge=bridge70]
+[admin@MikroTik] > /interface bridge port remove [find bridge=bridge71]
+[admin@MikroTik] > /interface bridge remove [find name=bridge70]
+[admin@MikroTik] > /interface bridge remove [find name=bridge71]
+[admin@MikroTik] > /interface bridge add name=bridge70
+[admin@MikroTik] > /interface bridge add name=bridge71
+[admin@MikroTik] > /interface bridge port remove [find interface=ether14]
+[admin@MikroTik] > /interface bridge port remove [find interface=ether18]
+[admin@MikroTik] > /interface bridge port remove [find interface=ether24]
+[admin@MikroTik] > /interface bridge port add bridge=bridge70 interface=ether14
+[admin@MikroTik] > /interface bridge port add bridge=bridge70 interface=ether18
+[admin@MikroTik] > /interface bridge port add bridge=bridge71 interface=ether24
+
+[admin@MikroTik] > /interface bridge port print brief where bridge!=bridge
+Flags: X - disabled, I - inactive, D - dynamic, H - hw-offload 
+ #     INTERFACE  BRIDGE     HW  PVID PR  PATH-COST INTERNA...    HORIZON
+ 0     ether14    bridge70   yes    1 0x         10         10       none
+ 1     ether18    bridge70   yes    1 0x         10         10       none
+ 2     ether24    bridge71   yes    1 0x         10         10       none

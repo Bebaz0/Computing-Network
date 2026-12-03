@@ -1,0 +1,7 @@
+netedu@tux73:~$ ping -b -c 5 172.16.70.255
+WARNING: pinging broadcast address
+PING 172.16.70.255 (172.16.70.255) 56(84) bytes of data.
+
+--- 172.16.70.255 ping statistics ---
+5 packets transmitted, 0 received, 100% packet loss, time 4040ms
+

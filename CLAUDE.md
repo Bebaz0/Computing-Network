@@ -35,7 +35,8 @@ Must compile and run on the tux (Linux, gcc); develop locally on macOS, but use 
 
 Topology per bench Y: `172.16.Y0.0/24` (tuxY3 .1, tuxY4 .254), `172.16.Y1.0/24` (tuxY2 .1, tuxY4 .253, Rc .254), Rc ether1 → lab network `172.16.1.0/24` as `172.16.1.Y9` (FTP server at `.10`, gateway `.254`). Management network `10.227.20.0/24` (the SSH addresses).
 Experiments: 1 IP network (ifconfig, arp, ping) · 2 two bridges on the MikroTik switch · 3 tuxY4 as Linux router (`ip_forward=1`, `icmp_echo_ignore_broadcasts=0`) · 4 MikroTik router Rc + NAT, ICMP redirects · 5 DNS (`services.netlab.fe.up.pt`, `10.227.20.3`, in `/etc/resolv.conf`) · 6 run the download app on tuxY3, Wireshark TCP analysis.
-Command reference (Linux and RouterOS) is on slides 46–51 of the guide. Switch/router console: GTKTerm on `/dev/ttyS0`, 115200 baud, user `admin`, blank password.
+Command reference (Linux and RouterOS) is on slides 46–51 of the guide. Switch/router console: GTKTerm on `/dev/ttyS0`, 115200 baud, user `admin`, blank password (the user logs in, never Claude).
+Driving the console from Claude: over SSH on the tux whose S0 is patched, `stty -F /dev/ttyS0 115200 raw -echo`, write characters to `/dev/ttyS0` and read it with `cat`. If the prompt shows `>>` (yellow second `>`), RouterOS HotLock autocomplete is on and garbles input: send Ctrl+V (`\026`) to turn it off. Use `without-paging` on every `print`, or the pager swallows the next command.
 At the demo the bridge IP addresses are changed, so keep configs parameterized by bench number.
 
 ## Deliverables

@@ -50,7 +50,7 @@ experiments/expN/
 
 **5. Switch and router**
 
-Their consoles are reached through a tux serial port: patch the tux S0 jack to panel jack 2 (switch) or 1 (router), then use GTKTerm on that tux at 115200 baud. Logging in is done by you; Claude can then check the connection from the tux.
+Their consoles are reached through a tux serial port: patch the tux S0 jack to panel jack 2 (switch) or 1 (router), then use GTKTerm on that tux at 115200 baud. Logging in is done by you. Once a session is logged in, Claude types the RouterOS commands through the tux serial port and saves the console output to the experiment's logs.
 
 ## Deadlines
 
