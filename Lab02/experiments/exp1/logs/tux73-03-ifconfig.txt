@@ -1,0 +1,9 @@
+netedu@tux73:~$ ifconfig if_e1
+if_e1: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1500
+        inet 172.16.70.1  netmask 255.255.255.0  broadcast 172.16.70.255
+        ether ec:75:0c:c2:3c:ab  txqueuelen 1000  (Ethernet)
+        RX packets 4508808  bytes 6818344815 (6.8 GB)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 392212  bytes 26205527 (26.2 MB)
+        TX errors 0  dropped 59 overruns 0  carrier 0  collisions 0
+

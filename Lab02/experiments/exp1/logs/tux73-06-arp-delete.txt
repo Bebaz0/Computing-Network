@@ -1,0 +1,2 @@
+netedu@tux73:~$ sudo arp -d 172.16.70.254; arp -a | grep if_e1 || echo '(no if_e1 entries)'
+(no if_e1 entries)

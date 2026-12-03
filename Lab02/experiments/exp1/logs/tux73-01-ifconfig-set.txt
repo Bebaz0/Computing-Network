@@ -1,0 +1,1 @@
+netedu@tux73:~$ sudo ifconfig if_e1 172.16.70.1/24 up

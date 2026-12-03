@@ -17,6 +17,7 @@ ssh -X netedu@10.227.20.XY
 ```
 
 X = bench number, Y = tux number (2, 3 or 4). Example: bench 5, tux 3 → `10.227.20.53`.
+Key auth is set up per tux with `ssh-copy-id` (the user types the password, never Claude). On the tux: `sudo` needs no password; interfaces are literally named `if_e1`, `if_e2`, `if_mng` (management); `tcpdump` is installed, so captures can be taken remotely (`sudo tcpdump -i if_e1 -w /tmp/x.pcap`) and copied back with `scp`. Previous groups leave config behind: check `route -n` and clean leftovers before an experiment.
 **Bench and tux change every session: always ask the user which bench and which tux before connecting or giving bench-specific commands.** Never reuse a value from an earlier session.
 
 The guide writes the bench number as `Y` (tuxY2/Y3/Y4, `172.16.Y0.0/24`, bridgeY0). That `Y` is the same number as the bench `X` in the SSH address above: substitute it when producing commands.

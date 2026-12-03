@@ -1,0 +1,2 @@
+netedu@tux73:~$ arp -a | grep if_e1
+? (172.16.70.254) at ec:75:0c:c2:26:6a [ether] on if_e1

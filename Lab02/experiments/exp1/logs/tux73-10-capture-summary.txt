@@ -1,0 +1,29 @@
+netedu@tux73:~$ tcpdump -nn -e -r /tmp/exp1.pcap 2>/dev/null
+20:26:35.894536 c4:ad:34:1c:8b:c8 > 01:80:c2:00:00:00, 802.3, length 39: LLC, dsap STP (0x42) Individual, ssap STP (0x42) Command, ctrl 0x03: STP 802.1w, Rapid STP, Flags [Learn, Forward], bridge-id 8000.c4:ad:34:1c:8b:bb.800e, length 36
+20:26:36.080566 ec:75:0c:c2:3c:ab > ff:ff:ff:ff:ff:ff, ethertype ARP (0x0806), length 42: Request who-has 172.16.70.254 tell 172.16.70.1, length 28
+20:26:36.080702 ec:75:0c:c2:26:6a > ec:75:0c:c2:3c:ab, ethertype ARP (0x0806), length 60: Reply 172.16.70.254 is-at ec:75:0c:c2:26:6a, length 46
+20:26:36.080713 ec:75:0c:c2:3c:ab > ec:75:0c:c2:26:6a, ethertype IPv4 (0x0800), length 98: 172.16.70.1 > 172.16.70.254: ICMP echo request, id 15830, seq 1, length 64
+20:26:36.080790 ec:75:0c:c2:26:6a > ec:75:0c:c2:3c:ab, ethertype IPv4 (0x0800), length 98: 172.16.70.254 > 172.16.70.1: ICMP echo reply, id 15830, seq 1, length 64
+20:26:37.099620 ec:75:0c:c2:3c:ab > ec:75:0c:c2:26:6a, ethertype IPv4 (0x0800), length 98: 172.16.70.1 > 172.16.70.254: ICMP echo request, id 15830, seq 2, length 64
+20:26:37.099834 ec:75:0c:c2:26:6a > ec:75:0c:c2:3c:ab, ethertype IPv4 (0x0800), length 98: 172.16.70.254 > 172.16.70.1: ICMP echo reply, id 15830, seq 2, length 64
+20:26:37.896749 c4:ad:34:1c:8b:c8 > 01:80:c2:00:00:00, 802.3, length 39: LLC, dsap STP (0x42) Individual, ssap STP (0x42) Command, ctrl 0x03: STP 802.1w, Rapid STP, Flags [Learn, Forward], bridge-id 8000.c4:ad:34:1c:8b:bb.800e, length 36
+20:26:38.123590 ec:75:0c:c2:3c:ab > ec:75:0c:c2:26:6a, ethertype IPv4 (0x0800), length 98: 172.16.70.1 > 172.16.70.254: ICMP echo request, id 15830, seq 3, length 64
+20:26:38.123785 ec:75:0c:c2:26:6a > ec:75:0c:c2:3c:ab, ethertype IPv4 (0x0800), length 98: 172.16.70.254 > 172.16.70.1: ICMP echo reply, id 15830, seq 3, length 64
+20:26:39.147584 ec:75:0c:c2:3c:ab > ec:75:0c:c2:26:6a, ethertype IPv4 (0x0800), length 98: 172.16.70.1 > 172.16.70.254: ICMP echo request, id 15830, seq 4, length 64
+20:26:39.147784 ec:75:0c:c2:26:6a > ec:75:0c:c2:3c:ab, ethertype IPv4 (0x0800), length 98: 172.16.70.254 > 172.16.70.1: ICMP echo reply, id 15830, seq 4, length 64
+20:26:39.898935 c4:ad:34:1c:8b:c8 > 01:80:c2:00:00:00, 802.3, length 39: LLC, dsap STP (0x42) Individual, ssap STP (0x42) Command, ctrl 0x03: STP 802.1w, Rapid STP, Flags [Learn, Forward], bridge-id 8000.c4:ad:34:1c:8b:bb.800e, length 36
+20:26:40.171597 ec:75:0c:c2:3c:ab > ec:75:0c:c2:26:6a, ethertype IPv4 (0x0800), length 98: 172.16.70.1 > 172.16.70.254: ICMP echo request, id 15830, seq 5, length 64
+20:26:40.171784 ec:75:0c:c2:26:6a > ec:75:0c:c2:3c:ab, ethertype IPv4 (0x0800), length 98: 172.16.70.254 > 172.16.70.1: ICMP echo reply, id 15830, seq 5, length 64
+20:26:41.195613 ec:75:0c:c2:3c:ab > ec:75:0c:c2:26:6a, ethertype IPv4 (0x0800), length 98: 172.16.70.1 > 172.16.70.254: ICMP echo request, id 15830, seq 6, length 64
+20:26:41.195840 ec:75:0c:c2:26:6a > ec:75:0c:c2:3c:ab, ethertype IPv4 (0x0800), length 98: 172.16.70.254 > 172.16.70.1: ICMP echo reply, id 15830, seq 6, length 64
+20:26:41.901085 c4:ad:34:1c:8b:c8 > 01:80:c2:00:00:00, 802.3, length 39: LLC, dsap STP (0x42) Individual, ssap STP (0x42) Command, ctrl 0x03: STP 802.1w, Rapid STP, Flags [Learn, Forward], bridge-id 8000.c4:ad:34:1c:8b:bb.800e, length 36
+20:26:42.219602 ec:75:0c:c2:3c:ab > ec:75:0c:c2:26:6a, ethertype IPv4 (0x0800), length 98: 172.16.70.1 > 172.16.70.254: ICMP echo request, id 15830, seq 7, length 64
+20:26:42.219790 ec:75:0c:c2:26:6a > ec:75:0c:c2:3c:ab, ethertype IPv4 (0x0800), length 98: 172.16.70.254 > 172.16.70.1: ICMP echo reply, id 15830, seq 7, length 64
+20:26:43.243610 ec:75:0c:c2:3c:ab > ec:75:0c:c2:26:6a, ethertype IPv4 (0x0800), length 98: 172.16.70.1 > 172.16.70.254: ICMP echo request, id 15830, seq 8, length 64
+20:26:43.243799 ec:75:0c:c2:26:6a > ec:75:0c:c2:3c:ab, ethertype IPv4 (0x0800), length 98: 172.16.70.254 > 172.16.70.1: ICMP echo reply, id 15830, seq 8, length 64
+20:26:43.903261 c4:ad:34:1c:8b:c8 > 01:80:c2:00:00:00, 802.3, length 39: LLC, dsap STP (0x42) Individual, ssap STP (0x42) Command, ctrl 0x03: STP 802.1w, Rapid STP, Flags [Learn, Forward], bridge-id 8000.c4:ad:34:1c:8b:bb.800e, length 36
+20:26:44.267594 ec:75:0c:c2:3c:ab > ec:75:0c:c2:26:6a, ethertype IPv4 (0x0800), length 98: 172.16.70.1 > 172.16.70.254: ICMP echo request, id 15830, seq 9, length 64
+20:26:44.267792 ec:75:0c:c2:26:6a > ec:75:0c:c2:3c:ab, ethertype IPv4 (0x0800), length 98: 172.16.70.254 > 172.16.70.1: ICMP echo reply, id 15830, seq 9, length 64
+20:26:45.291589 ec:75:0c:c2:3c:ab > ec:75:0c:c2:26:6a, ethertype IPv4 (0x0800), length 98: 172.16.70.1 > 172.16.70.254: ICMP echo request, id 15830, seq 10, length 64
+20:26:45.291795 ec:75:0c:c2:26:6a > ec:75:0c:c2:3c:ab, ethertype IPv4 (0x0800), length 98: 172.16.70.254 > 172.16.70.1: ICMP echo reply, id 15830, seq 10, length 64
+20:26:45.905466 c4:ad:34:1c:8b:c8 > 01:80:c2:00:00:00, 802.3, length 39: LLC, dsap STP (0x42) Individual, ssap STP (0x42) Command, ctrl 0x03: STP 802.1w, Rapid STP, Flags [Learn, Forward], bridge-id 8000.c4:ad:34:1c:8b:bb.800e, length 36

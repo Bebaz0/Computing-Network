@@ -1,0 +1,10 @@
+netedu@tux73:~$ ifconfig lo
+lo: flags=73<UP,LOOPBACK,RUNNING>  mtu 65536
+        inet 127.0.0.1  netmask 255.0.0.0
+        inet6 ::1  prefixlen 128  scopeid 0x10<host>
+        loop  txqueuelen 1000  (Local Loopback)
+        RX packets 16439  bytes 1997306 (1.9 MB)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 16439  bytes 1997306 (1.9 MB)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
