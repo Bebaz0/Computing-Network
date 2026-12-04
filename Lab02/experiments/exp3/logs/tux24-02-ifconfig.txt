@@ -1,0 +1,20 @@
+$ ifconfig if_e1
+if_e1: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1500
+        inet 172.16.20.254  netmask 255.255.255.0  broadcast 172.16.20.255
+        inet6 fe80::ee75:cff:fec2:5146  prefixlen 64  scopeid 0x20<link>
+        ether ec:75:0c:c2:51:46  txqueuelen 1000  (Ethernet)
+        RX packets 523  bytes 33654 (33.6 KB)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 50  bytes 7633 (7.6 KB)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+
+$ ifconfig if_e2
+if_e2: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1500
+        inet 172.16.21.253  netmask 255.255.255.0  broadcast 172.16.21.255
+        inet6 fe80::ee75:cff:fec2:2630  prefixlen 64  scopeid 0x20<link>
+        ether ec:75:0c:c2:26:30  txqueuelen 1000  (Ethernet)
+        RX packets 28  bytes 4074 (4.0 KB)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 48  bytes 7489 (7.4 KB)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+

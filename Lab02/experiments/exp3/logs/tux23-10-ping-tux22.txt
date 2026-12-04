@@ -1,0 +1,16 @@
+$ ping -c 10 172.16.21.1
+PING 172.16.21.1 (172.16.21.1) 56(84) bytes of data.
+64 bytes from 172.16.21.1: icmp_seq=1 ttl=63 time=0.946 ms
+64 bytes from 172.16.21.1: icmp_seq=2 ttl=63 time=0.489 ms
+64 bytes from 172.16.21.1: icmp_seq=3 ttl=63 time=0.510 ms
+64 bytes from 172.16.21.1: icmp_seq=4 ttl=63 time=0.469 ms
+64 bytes from 172.16.21.1: icmp_seq=5 ttl=63 time=0.526 ms
+64 bytes from 172.16.21.1: icmp_seq=6 ttl=63 time=0.502 ms
+64 bytes from 172.16.21.1: icmp_seq=7 ttl=63 time=0.405 ms
+64 bytes from 172.16.21.1: icmp_seq=8 ttl=63 time=0.490 ms
+64 bytes from 172.16.21.1: icmp_seq=9 ttl=63 time=0.499 ms
+64 bytes from 172.16.21.1: icmp_seq=10 ttl=63 time=0.483 ms
+
+--- 172.16.21.1 ping statistics ---
+10 packets transmitted, 10 received, 0% packet loss, time 9229ms
+rtt min/avg/max/mdev = 0.405/0.531/0.946/0.141 ms

@@ -1,0 +1,33 @@
+$ ping -c 4 172.16.20.254
+PING 172.16.20.254 (172.16.20.254) 56(84) bytes of data.
+64 bytes from 172.16.20.254: icmp_seq=1 ttl=64 time=0.424 ms
+64 bytes from 172.16.20.254: icmp_seq=2 ttl=64 time=0.263 ms
+64 bytes from 172.16.20.254: icmp_seq=3 ttl=64 time=0.270 ms
+64 bytes from 172.16.20.254: icmp_seq=4 ttl=64 time=0.259 ms
+
+--- 172.16.20.254 ping statistics ---
+4 packets transmitted, 4 received, 0% packet loss, time 3111ms
+rtt min/avg/max/mdev = 0.259/0.304/0.424/0.069 ms
+
+$ ping -c 4 172.16.21.253
+PING 172.16.21.253 (172.16.21.253) 56(84) bytes of data.
+64 bytes from 172.16.21.253: icmp_seq=1 ttl=64 time=0.277 ms
+64 bytes from 172.16.21.253: icmp_seq=2 ttl=64 time=0.225 ms
+64 bytes from 172.16.21.253: icmp_seq=3 ttl=64 time=0.248 ms
+64 bytes from 172.16.21.253: icmp_seq=4 ttl=64 time=0.273 ms
+
+--- 172.16.21.253 ping statistics ---
+4 packets transmitted, 4 received, 0% packet loss, time 3069ms
+rtt min/avg/max/mdev = 0.225/0.255/0.277/0.020 ms
+
+$ ping -c 4 172.16.21.1
+PING 172.16.21.1 (172.16.21.1) 56(84) bytes of data.
+64 bytes from 172.16.21.1: icmp_seq=1 ttl=63 time=0.742 ms
+64 bytes from 172.16.21.1: icmp_seq=2 ttl=63 time=0.493 ms
+64 bytes from 172.16.21.1: icmp_seq=3 ttl=63 time=0.491 ms
+64 bytes from 172.16.21.1: icmp_seq=4 ttl=63 time=0.485 ms
+
+--- 172.16.21.1 ping statistics ---
+4 packets transmitted, 4 received, 0% packet loss, time 3069ms
+rtt min/avg/max/mdev = 0.485/0.552/0.742/0.109 ms
+

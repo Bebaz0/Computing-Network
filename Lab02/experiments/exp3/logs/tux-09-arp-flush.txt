@@ -1,0 +1,10 @@
+== Tux22 before
+172.16.21.253 lladdr ec:75:0c:c2:26:30 REACHABLE 
+after flush:
+== Tux23 before
+172.16.20.254 lladdr ec:75:0c:c2:51:46 REACHABLE 
+after flush:
+== Tux24 before
+172.16.20.1 lladdr 8c:90:2d:fd:b1:10 REACHABLE 
+172.16.21.1 lladdr 8c:90:2d:fd:a5:7b REACHABLE 
+after flush:

@@ -1,0 +1,60 @@
+/interface bridge port remove [find bridge=br
+idgeY0]MikroTik] /interface> /interface bridge port remove [find bridge=bridgeY0]
+[admin@MikroTik] /interface> /interface bridge port remove [find bridge=br
+idgeY1]MikroTik] /interface> /interface bridge port remove [find bridge=bridgeY1]
+[admin@MikroTik] /interface> /interface bridge port remove [find interface
+=ether13]kroTik] /interface> /interface bridge port remove [find interface=ether13]
+[admin@MikroTik] /interface> /interface bridge port remove [find interface
+=ether14]kroTik] /interface> /interface bridge port remove [find interface=ether14]
+[admin@MikroTik] /interface> /interface bridge port remove [find interface
+=ether24]kroTik] /interface> /interface bridge port remove [find interface=ether24]
+[admin@MikroTik] /interface> /interface bridge remove bridgeY0[admin@MikroTik] /interface> /interface bridge remove bridgeY0
+[admin@MikroTik] /interface> /interface bridge remove bridgeY1[admin@MikroTik] /interface> /interface bridge remove bridgeY1
+[admin@MikroTik] /interface> /interface bridge print brief without-paging[admin@MikroTik] /interface> /interface bridge print brief without-paging
+Flags: X - disabled, R - running 
+ #   NAME                                            MTU ACTUAL-MTU L2MTU
+ 0 R ;;; defconf
+     bridge                                         auto       1500  1592
+
+[admin@MikroTik] /interface> /interface bridge port print brief without-pa
+gingin@MikroTik] /interface> /interface bridge port print brief without-paging
+Flags: X - disabled, I - inactive, D - dynamic, H - hw-offload 
+ #     INTERFACE  BRIDGE     HW  PVID PR  PATH-COST INTERNA...    HORIZON
+ 0 I H ;;; defconf
+       ether1     bridge     yes    1 0x         10         10       none
+ 1 I H ;;; defconf
+       ether2     bridge     yes    1 0x         10         10       none
+ 2 I H ;;; defconf
+       ether3     bridge     yes    1 0x         10         10       none
+ 3   H ;;; defconf
+       ether4     bridge     yes    1 0x         10         10       none
+ 4 I H ;;; defconf
+       ether5     bridge     yes    1 0x         10         10       none
+ 5 I H ;;; defconf
+       ether6     bridge     yes    1 0x         10         10       none
+ 6 I H ;;; defconf
+       ether7     bridge     yes    1 0x         10         10       none
+ 7 I H ;;; defconf
+       ether9     bridge     yes    1 0x         10         10       none
+ 8 I H ;;; defconf
+       ether11    bridge     yes    1 0x         10         10       none
+ 9 I H ;;; defconf
+       ether15    bridge     yes    1 0x         10         10       none
+10 I H ;;; defconf
+       ether17    bridge     yes    1 0x         10         10       none
+11 I H ;;; defconf
+       ether19    bridge     yes    1 0x         10         10       none
+12 I H ;;; defconf
+       ether20    bridge     yes    1 0x         10         10       none
+13 I H ;;; defconf
+       ether21    bridge     yes    1 0x         10         10       none
+14 I H ;;; defconf
+       ether22    bridge     yes    1 0x         10         10       none
+15 I H ;;; defconf
+       ether23    bridge     yes    1 0x         10         10       none
+16 I H ;;; defconf
+       sfp-sfp... bridge     yes    1 0x         10         10       none
+17 I H ;;; defconf
+       sfp-sfp... bridge     yes    1 0x         10         10       none
+
+[admin@MikroTik] /interface> 
