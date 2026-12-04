@@ -1,0 +1,8 @@
+/ip firewall nat disable 0[admin@MikroTik] > /ip firewall nat disable 0
+[admin@MikroTik] >                                                             [admin@MikroTik] > /ip firewall nat print without-paging[admin@MikroTik] > /ip firewall nat print without-paging
+Flags: X - disabled, I - invalid, D - dynamic 
+ 0 X  ;;; defconf: masquerade
+      chain=srcnat action=masquerade out-interface-list=WAN 
+      ipsec-policy=out,none 
+
+[admin@MikroTik] >                                                             [admin@MikroTik] > 

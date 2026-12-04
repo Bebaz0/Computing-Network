@@ -1,0 +1,11 @@
+/interface bridge port print brief without-pa
+ging where !(bridge=bridge)> /interface bridge port print brief without-paging where !(bridge=bridge)
+Flags: X - disabled, I - inactive, D - dynamic, H - hw-offload 
+ #     INTERFACE  BRIDGE     HW  PVID PR  PATH-COST INTERNA...    HORIZON
+ 0     ether2     bridge20   yes    1 0x         10         10       none
+ 1     ether4     bridge20   yes    1 0x         10         10       none
+ 2     ether10    bridge21   yes    1 0x         10         10       none
+ 3     ether12    bridge21   yes    1 0x         10         10       none
+ 4     ether15    bridge21   yes    1 0x         10         10       none
+
+[admin@MikroTik] /interface> 

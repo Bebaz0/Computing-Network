@@ -1,0 +1,11 @@
+$ ping -c 5 172.16.1.10   (NAT enabled)
+PING 172.16.1.10 (172.16.1.10) 56(84) bytes of data.
+64 bytes from 172.16.1.10: icmp_seq=1 ttl=62 time=8.37 ms
+64 bytes from 172.16.1.10: icmp_seq=2 ttl=62 time=0.547 ms
+64 bytes from 172.16.1.10: icmp_seq=3 ttl=62 time=0.559 ms
+64 bytes from 172.16.1.10: icmp_seq=4 ttl=62 time=0.508 ms
+64 bytes from 172.16.1.10: icmp_seq=5 ttl=62 time=0.556 ms
+
+--- 172.16.1.10 ping statistics ---
+5 packets transmitted, 5 received, 0% packet loss, time 4083ms
+rtt min/avg/max/mdev = 0.508/2.107/8.367/3.129 ms

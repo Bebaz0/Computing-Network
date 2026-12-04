@@ -1,0 +1,36 @@
+$ sudo sysctl net.ipv4.conf.if_e1.accept_redirects=0
+net.ipv4.conf.if_e1.accept_redirects = 0
+$ sudo sysctl net.ipv4.conf.all.accept_redirects=0
+net.ipv4.conf.all.accept_redirects = 0
+$ sudo route del -net 172.16.20.0/24 gw 172.16.21.253
+$ sudo route add -net 172.16.20.0/24 gw 172.16.21.254
+$ route -n
+Kernel IP routing table
+Destination     Gateway         Genmask         Flags Metric Ref    Use Iface
+0.0.0.0         10.227.20.254   0.0.0.0         UG    0      0        0 if_mng
+10.227.20.0     0.0.0.0         255.255.255.0   U     0      0        0 if_mng
+169.254.0.0     0.0.0.0         255.255.0.0     U     1000   0        0 if_mng
+172.16.1.0      172.16.21.254   255.255.255.0   UG    0      0        0 if_e1
+172.16.20.0     172.16.21.254   255.255.255.0   UG    0      0        0 if_e1
+172.16.21.0     0.0.0.0         255.255.255.0   U     0      0        0 if_e1
+172.17.0.0      0.0.0.0         255.255.0.0     U     0      0        0 docker0
+$ ping -c 5 172.16.20.1
+PING 172.16.20.1 (172.16.20.1) 56(84) bytes of data.
+64 bytes from 172.16.20.1: icmp_seq=1 ttl=63 time=0.750 ms
+From 172.16.21.254: icmp_seq=2 Redirect Host(New nexthop: 172.16.21.253)
+64 bytes from 172.16.20.1: icmp_seq=2 ttl=63 time=0.571 ms
+From 172.16.21.254: icmp_seq=3 Redirect Host(New nexthop: 172.16.21.253)
+64 bytes from 172.16.20.1: icmp_seq=3 ttl=63 time=0.585 ms
+From 172.16.21.254: icmp_seq=4 Redirect Host(New nexthop: 172.16.21.253)
+64 bytes from 172.16.20.1: icmp_seq=4 ttl=63 time=0.583 ms
+From 172.16.21.254: icmp_seq=5 Redirect Host(New nexthop: 172.16.21.253)
+64 bytes from 172.16.20.1: icmp_seq=5 ttl=63 time=0.564 ms
+
+--- 172.16.20.1 ping statistics ---
+5 packets transmitted, 5 received, 0% packet loss, time 4129ms
+rtt min/avg/max/mdev = 0.564/0.610/0.750/0.070 ms
+$ traceroute -n 172.16.20.1
+traceroute to 172.16.20.1 (172.16.20.1), 30 hops max, 60 byte packets
+ 1  172.16.21.254  0.112 ms  0.097 ms  0.095 ms
+ 2  172.16.21.253  0.219 ms  0.214 ms  0.214 ms
+ 3  172.16.20.1  0.390 ms  0.406 ms  0.378 ms

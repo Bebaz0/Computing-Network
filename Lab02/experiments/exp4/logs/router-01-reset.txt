@@ -1,0 +1,7 @@
+/system reset-configuration[admin@MikroTik] > /system reset-configuration
+Dangerous! Reset anyway? [y/N]: 
+y
+system configuration will be reset
+
+Rebooting...
+Stopping services...78Restarting system.

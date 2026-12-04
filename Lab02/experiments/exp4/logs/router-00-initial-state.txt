@@ -1,0 +1,68 @@
+/system identity print[admin@MikroTik] > /system identity print
+  name: MikroTik
+[admin@MikroTik] > /interface ethernet print without-paging[admin@MikroTik] > /interface ethernet print without-paging
+Flags: X - disabled, R - running, S - slave 
+ #    NAME           MTU MAC-ADDRESS       ARP             SWITCH        
+ 0 R  ether1        1500 74:4D:28:EB:18:DA enabled         switch1       
+ 1 RS ether2        1500 74:4D:28:EB:18:DB enabled         switch1       
+ 2  S ether3        1500 74:4D:28:EB:18:DC enabled         switch1       
+ 3  S ether4        1500 74:4D:28:EB:18:DD enabled         switch1       
+ 4  S ether5        1500 74:4D:28:EB:18:DE enabled         switch1       
+ 5  S ether6        1500 74:4D:28:EB:18:E0 enabled         switch2       
+ 6  S ether7        1500 74:4D:28:EB:18:E1 enabled         switch2       
+ 7  S ether8        1500 74:4D:28:EB:18:E2 enabled         switch2       
+ 8  S ether9        1500 74:4D:28:EB:18:E3 enabled         switch2       
+ 9  S ether10       1500 74:4D:28:EB:18:E4 enabled         switch2       
+10  S sfp1          1500 74:4D:28:EB:18:DF enabled        
+
+[admin@MikroTik] > /interface bridge port print brief without-paging[admin@MikroTik] > /interface bridge port print brief without-paging
+Flags: X - disabled, I - inactive, D - dynamic, H - hw-offload 
+ #     INTERFACE  BRIDGE     HW  PVID PR  PATH-COST INTERNA...    HORIZON
+ 0   H ;;; defconf
+       ether2     bridge     yes    1 0x         10         10       none
+ 1 I H ;;; defconf
+       ether3     bridge     yes    1 0x         10         10       none
+ 2 I H ;;; defconf
+       ether4     bridge     yes    1 0x         10         10       none
+ 3 I H ;;; defconf
+       ether5     bridge     yes    1 0x         10         10       none
+ 4 I H ;;; defconf
+       ether6     bridge     yes    1 0x         10         10       none
+ 5 I H ;;; defconf
+       ether7     bridge     yes    1 0x         10         10       none
+ 6 I H ;;; defconf
+       ether8     bridge     yes    1 0x         10         10       none
+ 7 I H ;;; defconf
+       ether9     bridge     yes    1 0x         10         10       none
+ 8 I H ;;; defconf
+       ether10    bridge     yes    1 0x         10         10       none
+ 9 I   ;;; defconf
+       sfp1       bridge     yes    1 0x         10         10       none
+
+[admin@MikroTik] > /ip address print without-paging[admin@MikroTik] > /ip address print without-paging
+Flags: X - disabled, I - invalid, D - dynamic 
+ #   ADDRESS            NETWORK         INTERFACE                        
+ 0   ;;; defconf
+     192.168.88.1/24    192.168.88.0    bridge                           
+ 1   172.16.1.21/24     172.16.1.0      ether1                           
+ 2   172.16.21.254/24   172.16.21.0     ether2                           
+
+[admin@MikroTik] > /ip route print without-paging[admin@MikroTik] > /ip route print without-paging
+Flags: X - disabled, A - active, D - dynamic, 
+C - connect, S - static, r - rip, b - bgp, o - ospf, m - mme, 
+B - blackhole, U - unreachable, P - prohibit 
+ #      DST-ADDRESS        PREF-SRC        GATEWAY            DISTANCE
+ 0 ADC  172.16.1.0/24      172.16.1.21     ether1                    0
+ 1   S  172.16.20.0/24                     172.16.1.21               1
+ 2 ADC  172.16.21.0/24     172.16.21.254   bridge                    0
+ 3 ADC  192.168.88.0/24    192.168.88.1    bridge                    0
+
+[admin@MikroTik] > /ip firewall nat print without-paging[admin@MikroTik] > /ip firewall nat print without-paging
+Flags: X - disabled, I - invalid, D - dynamic 
+ 0    ;;; defconf: masquerade
+      chain=srcnat action=masquerade out-interface-list=WAN 
+      ipsec-policy=out,none 
+
+[admin@MikroTik] > /ip firewall filter print brief without-paging[admin@MikroTik] > /ip firewall filter print brief without-paging
+expected end of command (line 1 column 27)
+[admin@MikroTik] > 
