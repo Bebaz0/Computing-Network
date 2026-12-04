@@ -1,0 +1,70 @@
+    0.517 Starting link-layer protocol application
+    0.518   - Serial port: /tmp/ttyS10
+    0.518   - Role: tx
+    0.518   - Baudrate: 1200
+    0.518   - Number of tries: 3
+    0.518   - Timeout: 4
+    0.518   - Filename: penguin.gif
+    0.518 Serial port /tmp/ttyS10 opened
+    0.518 Sent supervision frame: 7E 03 03 00 7E 
+    0.602 UA received
+    0.602 Sent I frame Ns=0 (20 bytes)
+    0.860 RR1 received
+    0.861 Sent I frame Ns=1 (1000 bytes)
+    4.866 Timeout waiting for RR (try 1/4)
+    7.452 Sent I frame Ns=1 (1000 bytes)
+    9.335 RR0 received
+   15.885 Sent I frame Ns=0 (1000 bytes)
+   19.889 Timeout waiting for RR (try 1/4)
+   24.326 Sent I frame Ns=0 (1000 bytes)
+   26.210 RR1 received
+   32.768 Sent I frame Ns=1 (1000 bytes)
+   36.772 Timeout waiting for RR (try 1/4)
+   41.219 Sent I frame Ns=1 (1000 bytes)
+   43.102 RR0 received
+   49.669 Sent I frame Ns=0 (1000 bytes)
+   53.672 Timeout waiting for RR (try 1/4)
+   58.085 Sent I frame Ns=0 (1000 bytes)
+   59.969 RR1 received
+   66.502 Sent I frame Ns=1 (1000 bytes)
+   70.504 Timeout waiting for RR (try 1/4)
+   74.960 Sent I frame Ns=1 (1000 bytes)
+   76.844 RR0 received
+   83.418 Sent I frame Ns=0 (1000 bytes)
+   87.420 Timeout waiting for RR (try 1/4)
+   91.860 Sent I frame Ns=0 (1000 bytes)
+   93.744 RR1 received
+  100.302 Sent I frame Ns=1 (1000 bytes)
+  104.303 Timeout waiting for RR (try 1/4)
+  108.693 Sent I frame Ns=1 (1000 bytes)
+  110.577 RR0 received
+  117.085 Sent I frame Ns=0 (1000 bytes)
+  121.087 Timeout waiting for RR (try 1/4)
+  125.485 Sent I frame Ns=0 (1000 bytes)
+  127.369 RR1 received
+  133.885 Sent I frame Ns=1 (1000 bytes)
+  137.888 Timeout waiting for RR (try 1/4)
+  142.310 Sent I frame Ns=1 (1000 bytes)
+  144.194 RR0 received
+  150.735 Sent I frame Ns=0 (1000 bytes)
+  154.738 Timeout waiting for RR (try 1/4)
+  159.160 Sent I frame Ns=0 (1000 bytes)
+  161.044 RR1 received
+  167.586 Sent I frame Ns=1 (1000 bytes)
+  171.587 Timeout waiting for RR (try 1/4)
+  176.085 Sent I frame Ns=1 (1000 bytes)
+  177.969 RR0 received
+  177.969 Sent I frame Ns=0 (4 bytes)
+  181.974 Timeout waiting for RR (try 1/4)
+  181.974 Sent I frame Ns=0 (4 bytes)
+  185.976 Timeout waiting for RR (try 2/4)
+  185.976 Sent I frame Ns=0 (4 bytes)
+  186.552 RR1 received
+  186.552 Sent I frame Ns=1 (20 bytes)
+  186.935 RR0 received
+  186.935 File sent (10968 bytes)
+  186.936 Statistics: 27 I frames sent, 13 retransmissions, 13 timeouts, 0 REJ received
+  186.936 Sent supervision frame: 7E 03 0B 08 7E 
+  187.019 DISC received
+  187.019 Sent supervision frame: 7E 01 07 06 7E 
+  187.019 TIMING t_data=186.333237 t_total=186.500854

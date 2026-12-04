@@ -1,0 +1,58 @@
+    0.514 Starting link-layer protocol application
+    0.515   - Serial port: /tmp/ttyS10
+    0.515   - Role: tx
+    0.515   - Baudrate: 9600
+    0.515   - Number of tries: 3
+    0.515   - Timeout: 4
+    0.515   - Filename: penguin.gif
+    0.515 Serial port /tmp/ttyS10 opened
+    0.515 Sent supervision frame: 7E 03 03 00 7E 
+    0.525 UA received
+    0.525 Sent I frame Ns=0 (20 bytes)
+    0.557 RR1 received
+    0.557 Sent I frame Ns=1 (1000 bytes)
+    1.616 RR0 received
+    1.617 Sent I frame Ns=0 (1000 bytes)
+    5.622 Timeout waiting for RR (try 1/4)
+    5.622 Sent I frame Ns=0 (1000 bytes)
+    6.682 RR1 received
+    6.682 Sent I frame Ns=1 (1000 bytes)
+    7.743 RR0 received
+    7.743 Sent I frame Ns=0 (1000 bytes)
+    8.801 RR1 received
+    8.801 Sent I frame Ns=1 (1000 bytes)
+    9.863 RR0 received
+    9.863 Sent I frame Ns=0 (1000 bytes)
+   10.924 REJ0 received
+   10.924 Sent I frame Ns=0 (1000 bytes)
+   11.984 RR1 received
+   11.984 Sent I frame Ns=1 (1000 bytes)
+   13.038 REJ1 received
+   13.038 Sent I frame Ns=1 (1000 bytes)
+   14.092 RR0 received
+   14.092 Sent I frame Ns=0 (1000 bytes)
+   15.147 REJ0 received
+   15.147 Sent I frame Ns=0 (1000 bytes)
+   16.203 REJ0 received
+   16.203 Sent I frame Ns=0 (1000 bytes)
+   17.258 RR1 received
+   17.258 Sent I frame Ns=1 (1000 bytes)
+   18.316 RR0 received
+   18.317 Sent I frame Ns=0 (1000 bytes)
+   19.375 RR1 received
+   19.375 Sent I frame Ns=1 (1000 bytes)
+   20.442 REJ1 received
+   20.443 Sent I frame Ns=1 (1000 bytes)
+   21.510 REJ1 received
+   21.510 Sent I frame Ns=1 (1000 bytes)
+   22.578 RR0 received
+   22.578 Sent I frame Ns=0 (4 bytes)
+   22.593 RR1 received
+   22.593 Sent I frame Ns=1 (20 bytes)
+   22.626 RR0 received
+   22.626 File sent (10968 bytes)
+   22.626 Statistics: 21 I frames sent, 7 retransmissions, 1 timeouts, 6 REJ received
+   22.626 Sent supervision frame: 7E 03 0B 08 7E 
+   22.636 DISC received
+   22.636 Sent supervision frame: 7E 01 07 06 7E 
+   22.636 TIMING t_data=22.100974 t_total=22.121775

@@ -1,0 +1,44 @@
+    0.511 Starting link-layer protocol application
+    0.511   - Serial port: /tmp/ttyS10
+    0.511   - Role: tx
+    0.511   - Baudrate: 57600
+    0.511   - Number of tries: 3
+    0.511   - Timeout: 4
+    0.511   - Filename: penguin.gif
+    0.512 Serial port /tmp/ttyS10 opened
+    0.512 Sent supervision frame: 7E 03 03 00 7E 
+    0.613 UA received
+    0.613 Sent I frame Ns=0 (20 bytes)
+    0.719 RR1 received
+    0.719 Sent I frame Ns=1 (1000 bytes)
+    0.995 RR0 received
+    0.995 Sent I frame Ns=0 (1000 bytes)
+    1.272 RR1 received
+    1.272 Sent I frame Ns=1 (1000 bytes)
+    1.549 RR0 received
+    1.549 Sent I frame Ns=0 (1000 bytes)
+    1.825 RR1 received
+    1.825 Sent I frame Ns=1 (1000 bytes)
+    2.102 RR0 received
+    2.102 Sent I frame Ns=0 (1000 bytes)
+    2.379 RR1 received
+    2.379 Sent I frame Ns=1 (1000 bytes)
+    2.655 RR0 received
+    2.655 Sent I frame Ns=0 (1000 bytes)
+    2.931 RR1 received
+    2.931 Sent I frame Ns=1 (1000 bytes)
+    3.207 RR0 received
+    3.207 Sent I frame Ns=0 (1000 bytes)
+    3.483 RR1 received
+    3.483 Sent I frame Ns=1 (1000 bytes)
+    3.761 RR0 received
+    3.761 Sent I frame Ns=0 (4 bytes)
+    3.864 RR1 received
+    3.864 Sent I frame Ns=1 (20 bytes)
+    3.969 RR0 received
+    3.969 File sent (10968 bytes)
+    3.969 Statistics: 14 I frames sent, 0 retransmissions, 0 timeouts, 0 REJ received
+    3.969 Sent supervision frame: 7E 03 0B 08 7E 
+    4.071 DISC received
+    4.071 Sent supervision frame: 7E 01 07 06 7E 
+    4.071 TIMING t_data=3.355890 t_total=3.559739

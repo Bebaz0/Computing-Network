@@ -1,0 +1,44 @@
+    0.006 Starting link-layer protocol application
+    0.007   - Serial port: /tmp/ttyS11
+    0.007   - Role: rx
+    0.007   - Baudrate: 38400
+    0.007   - Number of tries: 3
+    0.007   - Timeout: 4
+    0.007   - Filename: /Users/bebaz/Computing-Network/Lab01/experiments/results/rx_tmp.gif
+    0.007 Serial port /tmp/ttyS11 opened
+    0.522 Sent supervision frame: 7E 03 07 04 7E 
+    0.530 Received I frame Ns=0 (20 bytes)
+    0.530 Sent supervision frame: 7E 03 AB A8 7E 
+    0.530 Receiving file penguin.gif
+    0.530 File size: 10968 bytes
+    0.795 Received I frame Ns=1 (1000 bytes)
+    0.795 Sent supervision frame: 7E 03 AA A9 7E 
+    1.060 Received I frame Ns=0 (1000 bytes)
+    1.060 Sent supervision frame: 7E 03 AB A8 7E 
+    1.326 Received I frame Ns=1 (1000 bytes)
+    1.326 Sent supervision frame: 7E 03 AA A9 7E 
+    1.590 Received I frame Ns=0 (1000 bytes)
+    1.590 Sent supervision frame: 7E 03 AB A8 7E 
+    1.856 Received I frame Ns=1 (1000 bytes)
+    1.856 Sent supervision frame: 7E 03 AA A9 7E 
+    2.121 Received I frame Ns=0 (1000 bytes)
+    2.121 Sent supervision frame: 7E 03 AB A8 7E 
+    2.385 Received I frame Ns=1 (1000 bytes)
+    2.385 Sent supervision frame: 7E 03 AA A9 7E 
+    2.650 Received I frame Ns=0 (1000 bytes)
+    2.650 Sent supervision frame: 7E 03 AB A8 7E 
+    2.914 Received I frame Ns=1 (1000 bytes)
+    2.914 Sent supervision frame: 7E 03 AA A9 7E 
+    3.179 Received I frame Ns=0 (1000 bytes)
+    3.179 Sent supervision frame: 7E 03 AB A8 7E 
+    3.445 Received I frame Ns=1 (1000 bytes)
+    3.446 Sent supervision frame: 7E 03 AA A9 7E 
+    3.449 Received I frame Ns=0 (4 bytes)
+    3.449 Sent supervision frame: 7E 03 AB A8 7E 
+    3.457 Received I frame Ns=1 (20 bytes)
+    3.457 Sent supervision frame: 7E 03 AA A9 7E 
+    3.458 File received OK (10968 bytes)
+    3.458 Statistics: 14 I frames received, 0 duplicates, 0 REJ sent
+    3.460 DISC received
+    3.460 Sent supervision frame: 7E 01 0B 0A 7E 
+    3.463 UA received

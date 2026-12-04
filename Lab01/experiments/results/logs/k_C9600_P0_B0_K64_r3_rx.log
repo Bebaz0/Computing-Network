@@ -1,0 +1,364 @@
+    0.009 Starting link-layer protocol application
+    0.010   - Serial port: /tmp/ttyS11
+    0.010   - Role: rx
+    0.010   - Baudrate: 9600
+    0.010   - Number of tries: 3
+    0.010   - Timeout: 4
+    0.010   - Filename: /Users/bebaz/Computing-Network/Lab01/experiments/results/rx_tmp.gif
+    0.010 Serial port /tmp/ttyS11 opened
+    0.523 Sent supervision frame: 7E 03 07 04 7E 
+    0.555 Received I frame Ns=0 (20 bytes)
+    0.555 Sent supervision frame: 7E 03 AB A8 7E 
+    0.555 Receiving file penguin.gif
+    0.555 File size: 10968 bytes
+    0.636 Received I frame Ns=1 (67 bytes)
+    0.636 Sent supervision frame: 7E 03 AA A9 7E 
+    0.718 Received I frame Ns=0 (67 bytes)
+    0.718 Sent supervision frame: 7E 03 AB A8 7E 
+    0.799 Received I frame Ns=1 (67 bytes)
+    0.799 Sent supervision frame: 7E 03 AA A9 7E 
+    0.880 Received I frame Ns=0 (67 bytes)
+    0.880 Sent supervision frame: 7E 03 AB A8 7E 
+    0.962 Received I frame Ns=1 (67 bytes)
+    0.962 Sent supervision frame: 7E 03 AA A9 7E 
+    1.044 Received I frame Ns=0 (67 bytes)
+    1.044 Sent supervision frame: 7E 03 AB A8 7E 
+    1.125 Received I frame Ns=1 (67 bytes)
+    1.125 Sent supervision frame: 7E 03 AA A9 7E 
+    1.206 Received I frame Ns=0 (67 bytes)
+    1.206 Sent supervision frame: 7E 03 AB A8 7E 
+    1.287 Received I frame Ns=1 (67 bytes)
+    1.287 Sent supervision frame: 7E 03 AA A9 7E 
+    1.370 Received I frame Ns=0 (67 bytes)
+    1.370 Sent supervision frame: 7E 03 AB A8 7E 
+    1.453 Received I frame Ns=1 (67 bytes)
+    1.453 Sent supervision frame: 7E 03 AA A9 7E 
+    1.535 Received I frame Ns=0 (67 bytes)
+    1.535 Sent supervision frame: 7E 03 AB A8 7E 
+    1.617 Received I frame Ns=1 (67 bytes)
+    1.617 Sent supervision frame: 7E 03 AA A9 7E 
+    1.698 Received I frame Ns=0 (67 bytes)
+    1.698 Sent supervision frame: 7E 03 AB A8 7E 
+    1.780 Received I frame Ns=1 (67 bytes)
+    1.780 Sent supervision frame: 7E 03 AA A9 7E 
+    1.861 Received I frame Ns=0 (67 bytes)
+    1.861 Sent supervision frame: 7E 03 AB A8 7E 
+    1.944 Received I frame Ns=1 (67 bytes)
+    1.944 Sent supervision frame: 7E 03 AA A9 7E 
+    2.027 Received I frame Ns=0 (67 bytes)
+    2.027 Sent supervision frame: 7E 03 AB A8 7E 
+    2.108 Received I frame Ns=1 (67 bytes)
+    2.108 Sent supervision frame: 7E 03 AA A9 7E 
+    2.189 Received I frame Ns=0 (67 bytes)
+    2.190 Sent supervision frame: 7E 03 AB A8 7E 
+    2.271 Received I frame Ns=1 (67 bytes)
+    2.271 Sent supervision frame: 7E 03 AA A9 7E 
+    2.355 Received I frame Ns=0 (67 bytes)
+    2.355 Sent supervision frame: 7E 03 AB A8 7E 
+    2.436 Received I frame Ns=1 (67 bytes)
+    2.436 Sent supervision frame: 7E 03 AA A9 7E 
+    2.518 Received I frame Ns=0 (67 bytes)
+    2.518 Sent supervision frame: 7E 03 AB A8 7E 
+    2.600 Received I frame Ns=1 (67 bytes)
+    2.600 Sent supervision frame: 7E 03 AA A9 7E 
+    2.681 Received I frame Ns=0 (67 bytes)
+    2.681 Sent supervision frame: 7E 03 AB A8 7E 
+    2.762 Received I frame Ns=1 (67 bytes)
+    2.762 Sent supervision frame: 7E 03 AA A9 7E 
+    2.843 Received I frame Ns=0 (67 bytes)
+    2.844 Sent supervision frame: 7E 03 AB A8 7E 
+    2.925 Received I frame Ns=1 (67 bytes)
+    2.925 Sent supervision frame: 7E 03 AA A9 7E 
+    3.006 Received I frame Ns=0 (67 bytes)
+    3.006 Sent supervision frame: 7E 03 AB A8 7E 
+    3.087 Received I frame Ns=1 (67 bytes)
+    3.087 Sent supervision frame: 7E 03 AA A9 7E 
+    3.169 Received I frame Ns=0 (67 bytes)
+    3.169 Sent supervision frame: 7E 03 AB A8 7E 
+    3.250 Received I frame Ns=1 (67 bytes)
+    3.250 Sent supervision frame: 7E 03 AA A9 7E 
+    3.331 Received I frame Ns=0 (67 bytes)
+    3.331 Sent supervision frame: 7E 03 AB A8 7E 
+    3.412 Received I frame Ns=1 (67 bytes)
+    3.412 Sent supervision frame: 7E 03 AA A9 7E 
+    3.494 Received I frame Ns=0 (67 bytes)
+    3.494 Sent supervision frame: 7E 03 AB A8 7E 
+    3.575 Received I frame Ns=1 (67 bytes)
+    3.575 Sent supervision frame: 7E 03 AA A9 7E 
+    3.658 Received I frame Ns=0 (67 bytes)
+    3.658 Sent supervision frame: 7E 03 AB A8 7E 
+    3.739 Received I frame Ns=1 (67 bytes)
+    3.740 Sent supervision frame: 7E 03 AA A9 7E 
+    3.821 Received I frame Ns=0 (67 bytes)
+    3.821 Sent supervision frame: 7E 03 AB A8 7E 
+    3.902 Received I frame Ns=1 (67 bytes)
+    3.902 Sent supervision frame: 7E 03 AA A9 7E 
+    3.983 Received I frame Ns=0 (67 bytes)
+    3.983 Sent supervision frame: 7E 03 AB A8 7E 
+    4.066 Received I frame Ns=1 (67 bytes)
+    4.066 Sent supervision frame: 7E 03 AA A9 7E 
+    4.148 Received I frame Ns=0 (67 bytes)
+    4.148 Sent supervision frame: 7E 03 AB A8 7E 
+    4.231 Received I frame Ns=1 (67 bytes)
+    4.231 Sent supervision frame: 7E 03 AA A9 7E 
+    4.313 Received I frame Ns=0 (67 bytes)
+    4.313 Sent supervision frame: 7E 03 AB A8 7E 
+    4.396 Received I frame Ns=1 (67 bytes)
+    4.396 Sent supervision frame: 7E 03 AA A9 7E 
+    4.477 Received I frame Ns=0 (67 bytes)
+    4.477 Sent supervision frame: 7E 03 AB A8 7E 
+    4.558 Received I frame Ns=1 (67 bytes)
+    4.558 Sent supervision frame: 7E 03 AA A9 7E 
+    4.641 Received I frame Ns=0 (67 bytes)
+    4.641 Sent supervision frame: 7E 03 AB A8 7E 
+    4.722 Received I frame Ns=1 (67 bytes)
+    4.722 Sent supervision frame: 7E 03 AA A9 7E 
+    4.805 Received I frame Ns=0 (67 bytes)
+    4.805 Sent supervision frame: 7E 03 AB A8 7E 
+    4.887 Received I frame Ns=1 (67 bytes)
+    4.887 Sent supervision frame: 7E 03 AA A9 7E 
+    4.969 Received I frame Ns=0 (67 bytes)
+    4.969 Sent supervision frame: 7E 03 AB A8 7E 
+    5.050 Received I frame Ns=1 (67 bytes)
+    5.050 Sent supervision frame: 7E 03 AA A9 7E 
+    5.131 Received I frame Ns=0 (67 bytes)
+    5.131 Sent supervision frame: 7E 03 AB A8 7E 
+    5.212 Received I frame Ns=1 (67 bytes)
+    5.213 Sent supervision frame: 7E 03 AA A9 7E 
+    5.294 Received I frame Ns=0 (67 bytes)
+    5.294 Sent supervision frame: 7E 03 AB A8 7E 
+    5.375 Received I frame Ns=1 (67 bytes)
+    5.375 Sent supervision frame: 7E 03 AA A9 7E 
+    5.456 Received I frame Ns=0 (67 bytes)
+    5.456 Sent supervision frame: 7E 03 AB A8 7E 
+    5.537 Received I frame Ns=1 (67 bytes)
+    5.537 Sent supervision frame: 7E 03 AA A9 7E 
+    5.619 Received I frame Ns=0 (67 bytes)
+    5.619 Sent supervision frame: 7E 03 AB A8 7E 
+    5.701 Received I frame Ns=1 (67 bytes)
+    5.701 Sent supervision frame: 7E 03 AA A9 7E 
+    5.782 Received I frame Ns=0 (67 bytes)
+    5.782 Sent supervision frame: 7E 03 AB A8 7E 
+    5.866 Received I frame Ns=1 (67 bytes)
+    5.866 Sent supervision frame: 7E 03 AA A9 7E 
+    5.947 Received I frame Ns=0 (67 bytes)
+    5.947 Sent supervision frame: 7E 03 AB A8 7E 
+    6.028 Received I frame Ns=1 (67 bytes)
+    6.028 Sent supervision frame: 7E 03 AA A9 7E 
+    6.109 Received I frame Ns=0 (67 bytes)
+    6.109 Sent supervision frame: 7E 03 AB A8 7E 
+    6.191 Received I frame Ns=1 (67 bytes)
+    6.191 Sent supervision frame: 7E 03 AA A9 7E 
+    6.272 Received I frame Ns=0 (67 bytes)
+    6.272 Sent supervision frame: 7E 03 AB A8 7E 
+    6.353 Received I frame Ns=1 (67 bytes)
+    6.353 Sent supervision frame: 7E 03 AA A9 7E 
+    6.434 Received I frame Ns=0 (67 bytes)
+    6.434 Sent supervision frame: 7E 03 AB A8 7E 
+    6.516 Received I frame Ns=1 (67 bytes)
+    6.516 Sent supervision frame: 7E 03 AA A9 7E 
+    6.599 Received I frame Ns=0 (67 bytes)
+    6.599 Sent supervision frame: 7E 03 AB A8 7E 
+    6.681 Received I frame Ns=1 (67 bytes)
+    6.681 Sent supervision frame: 7E 03 AA A9 7E 
+    6.763 Received I frame Ns=0 (67 bytes)
+    6.763 Sent supervision frame: 7E 03 AB A8 7E 
+    6.847 Received I frame Ns=1 (67 bytes)
+    6.847 Sent supervision frame: 7E 03 AA A9 7E 
+    6.928 Received I frame Ns=0 (67 bytes)
+    6.928 Sent supervision frame: 7E 03 AB A8 7E 
+    7.009 Received I frame Ns=1 (67 bytes)
+    7.009 Sent supervision frame: 7E 03 AA A9 7E 
+    7.090 Received I frame Ns=0 (67 bytes)
+    7.091 Sent supervision frame: 7E 03 AB A8 7E 
+    7.173 Received I frame Ns=1 (67 bytes)
+    7.173 Sent supervision frame: 7E 03 AA A9 7E 
+    7.256 Received I frame Ns=0 (67 bytes)
+    7.256 Sent supervision frame: 7E 03 AB A8 7E 
+    7.337 Received I frame Ns=1 (67 bytes)
+    7.338 Sent supervision frame: 7E 03 AA A9 7E 
+    7.420 Received I frame Ns=0 (67 bytes)
+    7.420 Sent supervision frame: 7E 03 AB A8 7E 
+    7.501 Received I frame Ns=1 (67 bytes)
+    7.501 Sent supervision frame: 7E 03 AA A9 7E 
+    7.584 Received I frame Ns=0 (67 bytes)
+    7.584 Sent supervision frame: 7E 03 AB A8 7E 
+    7.666 Received I frame Ns=1 (67 bytes)
+    7.666 Sent supervision frame: 7E 03 AA A9 7E 
+    7.747 Received I frame Ns=0 (67 bytes)
+    7.747 Sent supervision frame: 7E 03 AB A8 7E 
+    7.828 Received I frame Ns=1 (67 bytes)
+    7.828 Sent supervision frame: 7E 03 AA A9 7E 
+    7.909 Received I frame Ns=0 (67 bytes)
+    7.909 Sent supervision frame: 7E 03 AB A8 7E 
+    7.991 Received I frame Ns=1 (67 bytes)
+    7.991 Sent supervision frame: 7E 03 AA A9 7E 
+    8.072 Received I frame Ns=0 (67 bytes)
+    8.072 Sent supervision frame: 7E 03 AB A8 7E 
+    8.154 Received I frame Ns=1 (67 bytes)
+    8.154 Sent supervision frame: 7E 03 AA A9 7E 
+    8.235 Received I frame Ns=0 (67 bytes)
+    8.235 Sent supervision frame: 7E 03 AB A8 7E 
+    8.317 Received I frame Ns=1 (67 bytes)
+    8.317 Sent supervision frame: 7E 03 AA A9 7E 
+    8.398 Received I frame Ns=0 (67 bytes)
+    8.398 Sent supervision frame: 7E 03 AB A8 7E 
+    8.479 Received I frame Ns=1 (67 bytes)
+    8.479 Sent supervision frame: 7E 03 AA A9 7E 
+    8.560 Received I frame Ns=0 (67 bytes)
+    8.560 Sent supervision frame: 7E 03 AB A8 7E 
+    8.642 Received I frame Ns=1 (67 bytes)
+    8.642 Sent supervision frame: 7E 03 AA A9 7E 
+    8.724 Received I frame Ns=0 (67 bytes)
+    8.724 Sent supervision frame: 7E 03 AB A8 7E 
+    8.805 Received I frame Ns=1 (67 bytes)
+    8.805 Sent supervision frame: 7E 03 AA A9 7E 
+    8.886 Received I frame Ns=0 (67 bytes)
+    8.886 Sent supervision frame: 7E 03 AB A8 7E 
+    8.968 Received I frame Ns=1 (67 bytes)
+    8.968 Sent supervision frame: 7E 03 AA A9 7E 
+    9.049 Received I frame Ns=0 (67 bytes)
+    9.049 Sent supervision frame: 7E 03 AB A8 7E 
+    9.130 Received I frame Ns=1 (67 bytes)
+    9.130 Sent supervision frame: 7E 03 AA A9 7E 
+    9.211 Received I frame Ns=0 (67 bytes)
+    9.211 Sent supervision frame: 7E 03 AB A8 7E 
+    9.293 Received I frame Ns=1 (67 bytes)
+    9.293 Sent supervision frame: 7E 03 AA A9 7E 
+    9.374 Received I frame Ns=0 (67 bytes)
+    9.374 Sent supervision frame: 7E 03 AB A8 7E 
+    9.455 Received I frame Ns=1 (67 bytes)
+    9.455 Sent supervision frame: 7E 03 AA A9 7E 
+    9.536 Received I frame Ns=0 (67 bytes)
+    9.536 Sent supervision frame: 7E 03 AB A8 7E 
+    9.618 Received I frame Ns=1 (67 bytes)
+    9.618 Sent supervision frame: 7E 03 AA A9 7E 
+    9.699 Received I frame Ns=0 (67 bytes)
+    9.699 Sent supervision frame: 7E 03 AB A8 7E 
+    9.780 Received I frame Ns=1 (67 bytes)
+    9.780 Sent supervision frame: 7E 03 AA A9 7E 
+    9.861 Received I frame Ns=0 (67 bytes)
+    9.862 Sent supervision frame: 7E 03 AB A8 7E 
+    9.943 Received I frame Ns=1 (67 bytes)
+    9.943 Sent supervision frame: 7E 03 AA A9 7E 
+   10.025 Received I frame Ns=0 (67 bytes)
+   10.025 Sent supervision frame: 7E 03 AB A8 7E 
+   10.106 Received I frame Ns=1 (67 bytes)
+   10.106 Sent supervision frame: 7E 03 AA A9 7E 
+   10.187 Received I frame Ns=0 (67 bytes)
+   10.188 Sent supervision frame: 7E 03 AB A8 7E 
+   10.269 Received I frame Ns=1 (67 bytes)
+   10.269 Sent supervision frame: 7E 03 AA A9 7E 
+   10.350 Received I frame Ns=0 (67 bytes)
+   10.350 Sent supervision frame: 7E 03 AB A8 7E 
+   10.432 Received I frame Ns=1 (67 bytes)
+   10.432 Sent supervision frame: 7E 03 AA A9 7E 
+   10.513 Received I frame Ns=0 (67 bytes)
+   10.513 Sent supervision frame: 7E 03 AB A8 7E 
+   10.595 Received I frame Ns=1 (67 bytes)
+   10.595 Sent supervision frame: 7E 03 AA A9 7E 
+   10.676 Received I frame Ns=0 (67 bytes)
+   10.676 Sent supervision frame: 7E 03 AB A8 7E 
+   10.757 Received I frame Ns=1 (67 bytes)
+   10.757 Sent supervision frame: 7E 03 AA A9 7E 
+   10.838 Received I frame Ns=0 (67 bytes)
+   10.838 Sent supervision frame: 7E 03 AB A8 7E 
+   10.920 Received I frame Ns=1 (67 bytes)
+   10.920 Sent supervision frame: 7E 03 AA A9 7E 
+   11.001 Received I frame Ns=0 (67 bytes)
+   11.001 Sent supervision frame: 7E 03 AB A8 7E 
+   11.084 Received I frame Ns=1 (67 bytes)
+   11.084 Sent supervision frame: 7E 03 AA A9 7E 
+   11.167 Received I frame Ns=0 (67 bytes)
+   11.167 Sent supervision frame: 7E 03 AB A8 7E 
+   11.248 Received I frame Ns=1 (67 bytes)
+   11.248 Sent supervision frame: 7E 03 AA A9 7E 
+   11.329 Received I frame Ns=0 (67 bytes)
+   11.329 Sent supervision frame: 7E 03 AB A8 7E 
+   11.410 Received I frame Ns=1 (67 bytes)
+   11.410 Sent supervision frame: 7E 03 AA A9 7E 
+   11.492 Received I frame Ns=0 (67 bytes)
+   11.492 Sent supervision frame: 7E 03 AB A8 7E 
+   11.574 Received I frame Ns=1 (67 bytes)
+   11.574 Sent supervision frame: 7E 03 AA A9 7E 
+   11.655 Received I frame Ns=0 (67 bytes)
+   11.655 Sent supervision frame: 7E 03 AB A8 7E 
+   11.736 Received I frame Ns=1 (67 bytes)
+   11.736 Sent supervision frame: 7E 03 AA A9 7E 
+   11.819 Received I frame Ns=0 (67 bytes)
+   11.819 Sent supervision frame: 7E 03 AB A8 7E 
+   11.900 Received I frame Ns=1 (67 bytes)
+   11.900 Sent supervision frame: 7E 03 AA A9 7E 
+   11.981 Received I frame Ns=0 (67 bytes)
+   11.981 Sent supervision frame: 7E 03 AB A8 7E 
+   12.062 Received I frame Ns=1 (67 bytes)
+   12.062 Sent supervision frame: 7E 03 AA A9 7E 
+   12.144 Received I frame Ns=0 (67 bytes)
+   12.144 Sent supervision frame: 7E 03 AB A8 7E 
+   12.225 Received I frame Ns=1 (67 bytes)
+   12.225 Sent supervision frame: 7E 03 AA A9 7E 
+   12.307 Received I frame Ns=0 (67 bytes)
+   12.307 Sent supervision frame: 7E 03 AB A8 7E 
+   12.388 Received I frame Ns=1 (67 bytes)
+   12.388 Sent supervision frame: 7E 03 AA A9 7E 
+   12.470 Received I frame Ns=0 (67 bytes)
+   12.470 Sent supervision frame: 7E 03 AB A8 7E 
+   12.551 Received I frame Ns=1 (67 bytes)
+   12.551 Sent supervision frame: 7E 03 AA A9 7E 
+   12.633 Received I frame Ns=0 (67 bytes)
+   12.633 Sent supervision frame: 7E 03 AB A8 7E 
+   12.714 Received I frame Ns=1 (67 bytes)
+   12.715 Sent supervision frame: 7E 03 AA A9 7E 
+   12.796 Received I frame Ns=0 (67 bytes)
+   12.796 Sent supervision frame: 7E 03 AB A8 7E 
+   12.877 Received I frame Ns=1 (67 bytes)
+   12.877 Sent supervision frame: 7E 03 AA A9 7E 
+   12.958 Received I frame Ns=0 (67 bytes)
+   12.958 Sent supervision frame: 7E 03 AB A8 7E 
+   13.039 Received I frame Ns=1 (67 bytes)
+   13.040 Sent supervision frame: 7E 03 AA A9 7E 
+   13.122 Received I frame Ns=0 (67 bytes)
+   13.122 Sent supervision frame: 7E 03 AB A8 7E 
+   13.203 Received I frame Ns=1 (67 bytes)
+   13.203 Sent supervision frame: 7E 03 AA A9 7E 
+   13.286 Received I frame Ns=0 (67 bytes)
+   13.286 Sent supervision frame: 7E 03 AB A8 7E 
+   13.370 Received I frame Ns=1 (67 bytes)
+   13.370 Sent supervision frame: 7E 03 AA A9 7E 
+   13.451 Received I frame Ns=0 (67 bytes)
+   13.451 Sent supervision frame: 7E 03 AB A8 7E 
+   13.533 Received I frame Ns=1 (67 bytes)
+   13.533 Sent supervision frame: 7E 03 AA A9 7E 
+   13.614 Received I frame Ns=0 (67 bytes)
+   13.615 Sent supervision frame: 7E 03 AB A8 7E 
+   13.697 Received I frame Ns=1 (67 bytes)
+   13.697 Sent supervision frame: 7E 03 AA A9 7E 
+   13.779 Received I frame Ns=0 (67 bytes)
+   13.779 Sent supervision frame: 7E 03 AB A8 7E 
+   13.862 Received I frame Ns=1 (67 bytes)
+   13.863 Sent supervision frame: 7E 03 AA A9 7E 
+   13.946 Received I frame Ns=0 (67 bytes)
+   13.946 Sent supervision frame: 7E 03 AB A8 7E 
+   14.028 Received I frame Ns=1 (67 bytes)
+   14.028 Sent supervision frame: 7E 03 AA A9 7E 
+   14.110 Received I frame Ns=0 (67 bytes)
+   14.110 Sent supervision frame: 7E 03 AB A8 7E 
+   14.192 Received I frame Ns=1 (67 bytes)
+   14.192 Sent supervision frame: 7E 03 AA A9 7E 
+   14.274 Received I frame Ns=0 (67 bytes)
+   14.274 Sent supervision frame: 7E 03 AB A8 7E 
+   14.355 Received I frame Ns=1 (67 bytes)
+   14.355 Sent supervision frame: 7E 03 AA A9 7E 
+   14.437 Received I frame Ns=0 (67 bytes)
+   14.437 Sent supervision frame: 7E 03 AB A8 7E 
+   14.520 Received I frame Ns=1 (67 bytes)
+   14.520 Sent supervision frame: 7E 03 AA A9 7E 
+   14.559 Received I frame Ns=0 (27 bytes)
+   14.559 Sent supervision frame: 7E 03 AB A8 7E 
+   14.592 Received I frame Ns=1 (20 bytes)
+   14.592 Sent supervision frame: 7E 03 AA A9 7E 
+   14.592 File received OK (10968 bytes)
+   14.592 Statistics: 174 I frames received, 0 duplicates, 0 REJ sent
+   14.602 DISC received
+   14.602 Sent supervision frame: 7E 01 0B 0A 7E 
+   14.612 UA received

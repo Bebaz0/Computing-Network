@@ -1,0 +1,706 @@
+    0.517 Starting link-layer protocol application
+    0.517   - Serial port: /tmp/ttyS10
+    0.517   - Role: tx
+    0.517   - Baudrate: 9600
+    0.517   - Number of tries: 3
+    0.517   - Timeout: 4
+    0.517   - Filename: penguin.gif
+    0.517 Serial port /tmp/ttyS10 opened
+    0.517 Sent supervision frame: 7E 03 03 00 7E 
+    0.527 UA received
+    0.527 Sent I frame Ns=0 (20 bytes)
+    0.560 RR1 received
+    0.560 Sent I frame Ns=1 (35 bytes)
+    0.607 RR0 received
+    0.608 Sent I frame Ns=0 (35 bytes)
+    0.655 RR1 received
+    0.655 Sent I frame Ns=1 (35 bytes)
+    0.703 RR0 received
+    0.703 Sent I frame Ns=0 (35 bytes)
+    0.752 RR1 received
+    0.752 Sent I frame Ns=1 (35 bytes)
+    0.800 RR0 received
+    0.800 Sent I frame Ns=0 (35 bytes)
+    0.848 RR1 received
+    0.848 Sent I frame Ns=1 (35 bytes)
+    0.896 RR0 received
+    0.896 Sent I frame Ns=0 (35 bytes)
+    0.944 RR1 received
+    0.944 Sent I frame Ns=1 (35 bytes)
+    0.993 RR0 received
+    0.993 Sent I frame Ns=0 (35 bytes)
+    1.041 RR1 received
+    1.041 Sent I frame Ns=1 (35 bytes)
+    1.089 RR0 received
+    1.089 Sent I frame Ns=0 (35 bytes)
+    1.137 RR1 received
+    1.137 Sent I frame Ns=1 (35 bytes)
+    1.185 RR0 received
+    1.185 Sent I frame Ns=0 (35 bytes)
+    1.232 RR1 received
+    1.233 Sent I frame Ns=1 (35 bytes)
+    1.280 RR0 received
+    1.280 Sent I frame Ns=0 (35 bytes)
+    1.328 RR1 received
+    1.328 Sent I frame Ns=1 (35 bytes)
+    1.376 RR0 received
+    1.376 Sent I frame Ns=0 (35 bytes)
+    1.424 RR1 received
+    1.424 Sent I frame Ns=1 (35 bytes)
+    1.473 RR0 received
+    1.473 Sent I frame Ns=0 (35 bytes)
+    1.521 RR1 received
+    1.521 Sent I frame Ns=1 (35 bytes)
+    1.569 RR0 received
+    1.569 Sent I frame Ns=0 (35 bytes)
+    1.619 RR1 received
+    1.619 Sent I frame Ns=1 (35 bytes)
+    1.667 RR0 received
+    1.667 Sent I frame Ns=0 (35 bytes)
+    1.716 RR1 received
+    1.716 Sent I frame Ns=1 (35 bytes)
+    1.764 RR0 received
+    1.764 Sent I frame Ns=0 (35 bytes)
+    1.812 RR1 received
+    1.812 Sent I frame Ns=1 (35 bytes)
+    1.860 RR0 received
+    1.860 Sent I frame Ns=0 (35 bytes)
+    1.907 RR1 received
+    1.908 Sent I frame Ns=1 (35 bytes)
+    1.955 RR0 received
+    1.955 Sent I frame Ns=0 (35 bytes)
+    2.004 RR1 received
+    2.004 Sent I frame Ns=1 (35 bytes)
+    2.052 RR0 received
+    2.052 Sent I frame Ns=0 (35 bytes)
+    2.100 RR1 received
+    2.100 Sent I frame Ns=1 (35 bytes)
+    2.149 RR0 received
+    2.149 Sent I frame Ns=0 (35 bytes)
+    2.197 RR1 received
+    2.197 Sent I frame Ns=1 (35 bytes)
+    2.247 RR0 received
+    2.247 Sent I frame Ns=0 (35 bytes)
+    2.295 RR1 received
+    2.295 Sent I frame Ns=1 (35 bytes)
+    2.343 RR0 received
+    2.343 Sent I frame Ns=0 (35 bytes)
+    2.391 RR1 received
+    2.391 Sent I frame Ns=1 (35 bytes)
+    2.439 RR0 received
+    2.439 Sent I frame Ns=0 (35 bytes)
+    2.487 RR1 received
+    2.487 Sent I frame Ns=1 (35 bytes)
+    2.535 RR0 received
+    2.535 Sent I frame Ns=0 (35 bytes)
+    2.582 RR1 received
+    2.583 Sent I frame Ns=1 (35 bytes)
+    2.634 RR0 received
+    2.634 Sent I frame Ns=0 (35 bytes)
+    2.681 RR1 received
+    2.681 Sent I frame Ns=1 (35 bytes)
+    2.729 RR0 received
+    2.729 Sent I frame Ns=0 (35 bytes)
+    2.777 RR1 received
+    2.777 Sent I frame Ns=1 (35 bytes)
+    2.825 RR0 received
+    2.825 Sent I frame Ns=0 (35 bytes)
+    2.873 RR1 received
+    2.873 Sent I frame Ns=1 (35 bytes)
+    2.921 RR0 received
+    2.921 Sent I frame Ns=0 (35 bytes)
+    2.970 RR1 received
+    2.970 Sent I frame Ns=1 (35 bytes)
+    3.018 RR0 received
+    3.018 Sent I frame Ns=0 (35 bytes)
+    3.066 RR1 received
+    3.066 Sent I frame Ns=1 (35 bytes)
+    3.114 RR0 received
+    3.114 Sent I frame Ns=0 (35 bytes)
+    3.162 RR1 received
+    3.162 Sent I frame Ns=1 (35 bytes)
+    3.210 RR0 received
+    3.210 Sent I frame Ns=0 (35 bytes)
+    3.257 RR1 received
+    3.258 Sent I frame Ns=1 (35 bytes)
+    3.305 RR0 received
+    3.305 Sent I frame Ns=0 (35 bytes)
+    3.353 RR1 received
+    3.353 Sent I frame Ns=1 (35 bytes)
+    3.401 RR0 received
+    3.401 Sent I frame Ns=0 (35 bytes)
+    3.449 RR1 received
+    3.449 Sent I frame Ns=1 (35 bytes)
+    3.497 RR0 received
+    3.497 Sent I frame Ns=0 (35 bytes)
+    3.545 RR1 received
+    3.545 Sent I frame Ns=1 (35 bytes)
+    3.593 RR0 received
+    3.593 Sent I frame Ns=0 (35 bytes)
+    3.641 RR1 received
+    3.641 Sent I frame Ns=1 (35 bytes)
+    3.689 RR0 received
+    3.689 Sent I frame Ns=0 (35 bytes)
+    3.737 RR1 received
+    3.737 Sent I frame Ns=1 (35 bytes)
+    3.785 RR0 received
+    3.785 Sent I frame Ns=0 (35 bytes)
+    3.833 RR1 received
+    3.833 Sent I frame Ns=1 (35 bytes)
+    3.880 RR0 received
+    3.880 Sent I frame Ns=0 (35 bytes)
+    3.928 RR1 received
+    3.928 Sent I frame Ns=1 (35 bytes)
+    3.976 RR0 received
+    3.976 Sent I frame Ns=0 (35 bytes)
+    4.024 RR1 received
+    4.024 Sent I frame Ns=1 (35 bytes)
+    4.072 RR0 received
+    4.072 Sent I frame Ns=0 (35 bytes)
+    4.120 RR1 received
+    4.120 Sent I frame Ns=1 (35 bytes)
+    4.169 RR0 received
+    4.169 Sent I frame Ns=0 (35 bytes)
+    4.218 RR1 received
+    4.218 Sent I frame Ns=1 (35 bytes)
+    4.266 RR0 received
+    4.266 Sent I frame Ns=0 (35 bytes)
+    4.314 RR1 received
+    4.314 Sent I frame Ns=1 (35 bytes)
+    4.362 RR0 received
+    4.362 Sent I frame Ns=0 (35 bytes)
+    4.410 RR1 received
+    4.410 Sent I frame Ns=1 (35 bytes)
+    4.457 RR0 received
+    4.458 Sent I frame Ns=0 (35 bytes)
+    4.505 RR1 received
+    4.505 Sent I frame Ns=1 (35 bytes)
+    4.553 RR0 received
+    4.553 Sent I frame Ns=0 (35 bytes)
+    4.601 RR1 received
+    4.601 Sent I frame Ns=1 (35 bytes)
+    4.649 RR0 received
+    4.649 Sent I frame Ns=0 (35 bytes)
+    4.698 RR1 received
+    4.698 Sent I frame Ns=1 (35 bytes)
+    4.746 RR0 received
+    4.746 Sent I frame Ns=0 (35 bytes)
+    4.795 RR1 received
+    4.795 Sent I frame Ns=1 (35 bytes)
+    4.845 RR0 received
+    4.845 Sent I frame Ns=0 (35 bytes)
+    4.893 RR1 received
+    4.893 Sent I frame Ns=1 (35 bytes)
+    4.941 RR0 received
+    4.941 Sent I frame Ns=0 (35 bytes)
+    4.990 RR1 received
+    4.990 Sent I frame Ns=1 (35 bytes)
+    5.039 RR0 received
+    5.039 Sent I frame Ns=0 (35 bytes)
+    5.087 RR1 received
+    5.087 Sent I frame Ns=1 (35 bytes)
+    5.136 RR0 received
+    5.136 Sent I frame Ns=0 (35 bytes)
+    5.184 RR1 received
+    5.184 Sent I frame Ns=1 (35 bytes)
+    5.231 RR0 received
+    5.231 Sent I frame Ns=0 (35 bytes)
+    5.279 RR1 received
+    5.279 Sent I frame Ns=1 (35 bytes)
+    5.328 RR0 received
+    5.328 Sent I frame Ns=0 (35 bytes)
+    5.376 RR1 received
+    5.376 Sent I frame Ns=1 (35 bytes)
+    5.424 RR0 received
+    5.424 Sent I frame Ns=0 (35 bytes)
+    5.472 RR1 received
+    5.472 Sent I frame Ns=1 (35 bytes)
+    5.521 RR0 received
+    5.521 Sent I frame Ns=0 (35 bytes)
+    5.570 RR1 received
+    5.570 Sent I frame Ns=1 (35 bytes)
+    5.618 RR0 received
+    5.618 Sent I frame Ns=0 (35 bytes)
+    5.667 RR1 received
+    5.667 Sent I frame Ns=1 (35 bytes)
+    5.715 RR0 received
+    5.715 Sent I frame Ns=0 (35 bytes)
+    5.763 RR1 received
+    5.763 Sent I frame Ns=1 (35 bytes)
+    5.811 RR0 received
+    5.811 Sent I frame Ns=0 (35 bytes)
+    5.859 RR1 received
+    5.859 Sent I frame Ns=1 (35 bytes)
+    5.906 RR0 received
+    5.906 Sent I frame Ns=0 (35 bytes)
+    5.954 RR1 received
+    5.954 Sent I frame Ns=1 (35 bytes)
+    6.002 RR0 received
+    6.002 Sent I frame Ns=0 (35 bytes)
+    6.050 RR1 received
+    6.050 Sent I frame Ns=1 (35 bytes)
+    6.098 RR0 received
+    6.098 Sent I frame Ns=0 (35 bytes)
+    6.146 RR1 received
+    6.146 Sent I frame Ns=1 (35 bytes)
+    6.194 RR0 received
+    6.194 Sent I frame Ns=0 (35 bytes)
+    6.242 RR1 received
+    6.242 Sent I frame Ns=1 (35 bytes)
+    6.290 RR0 received
+    6.290 Sent I frame Ns=0 (35 bytes)
+    6.338 RR1 received
+    6.338 Sent I frame Ns=1 (35 bytes)
+    6.386 RR0 received
+    6.386 Sent I frame Ns=0 (35 bytes)
+    6.434 RR1 received
+    6.434 Sent I frame Ns=1 (35 bytes)
+    6.481 RR0 received
+    6.481 Sent I frame Ns=0 (35 bytes)
+    6.529 RR1 received
+    6.529 Sent I frame Ns=1 (35 bytes)
+    6.577 RR0 received
+    6.577 Sent I frame Ns=0 (35 bytes)
+    6.626 RR1 received
+    6.626 Sent I frame Ns=1 (35 bytes)
+    6.674 RR0 received
+    6.674 Sent I frame Ns=0 (35 bytes)
+    6.722 RR1 received
+    6.722 Sent I frame Ns=1 (35 bytes)
+    6.771 RR0 received
+    6.771 Sent I frame Ns=0 (35 bytes)
+    6.820 RR1 received
+    6.820 Sent I frame Ns=1 (35 bytes)
+    6.868 RR0 received
+    6.868 Sent I frame Ns=0 (35 bytes)
+    6.916 RR1 received
+    6.916 Sent I frame Ns=1 (35 bytes)
+    6.964 RR0 received
+    6.964 Sent I frame Ns=0 (35 bytes)
+    7.012 RR1 received
+    7.012 Sent I frame Ns=1 (35 bytes)
+    7.060 RR0 received
+    7.060 Sent I frame Ns=0 (35 bytes)
+    7.107 RR1 received
+    7.108 Sent I frame Ns=1 (35 bytes)
+    7.155 RR0 received
+    7.155 Sent I frame Ns=0 (35 bytes)
+    7.203 RR1 received
+    7.203 Sent I frame Ns=1 (35 bytes)
+    7.251 RR0 received
+    7.251 Sent I frame Ns=0 (35 bytes)
+    7.299 RR1 received
+    7.299 Sent I frame Ns=1 (35 bytes)
+    7.347 RR0 received
+    7.347 Sent I frame Ns=0 (35 bytes)
+    7.395 RR1 received
+    7.395 Sent I frame Ns=1 (35 bytes)
+    7.443 RR0 received
+    7.443 Sent I frame Ns=0 (35 bytes)
+    7.491 RR1 received
+    7.491 Sent I frame Ns=1 (35 bytes)
+    7.539 RR0 received
+    7.539 Sent I frame Ns=0 (35 bytes)
+    7.587 RR1 received
+    7.587 Sent I frame Ns=1 (35 bytes)
+    7.636 RR0 received
+    7.636 Sent I frame Ns=0 (35 bytes)
+    7.684 RR1 received
+    7.685 Sent I frame Ns=1 (35 bytes)
+    7.734 RR0 received
+    7.734 Sent I frame Ns=0 (35 bytes)
+    7.781 RR1 received
+    7.781 Sent I frame Ns=1 (35 bytes)
+    7.829 RR0 received
+    7.829 Sent I frame Ns=0 (35 bytes)
+    7.878 RR1 received
+    7.878 Sent I frame Ns=1 (35 bytes)
+    7.928 RR0 received
+    7.928 Sent I frame Ns=0 (35 bytes)
+    7.976 RR1 received
+    7.976 Sent I frame Ns=1 (35 bytes)
+    8.024 RR0 received
+    8.024 Sent I frame Ns=0 (35 bytes)
+    8.072 RR1 received
+    8.072 Sent I frame Ns=1 (35 bytes)
+    8.120 RR0 received
+    8.120 Sent I frame Ns=0 (35 bytes)
+    8.168 RR1 received
+    8.168 Sent I frame Ns=1 (35 bytes)
+    8.216 RR0 received
+    8.216 Sent I frame Ns=0 (35 bytes)
+    8.264 RR1 received
+    8.264 Sent I frame Ns=1 (35 bytes)
+    8.312 RR0 received
+    8.312 Sent I frame Ns=0 (35 bytes)
+    8.361 RR1 received
+    8.361 Sent I frame Ns=1 (35 bytes)
+    8.408 RR0 received
+    8.408 Sent I frame Ns=0 (35 bytes)
+    8.458 RR1 received
+    8.458 Sent I frame Ns=1 (35 bytes)
+    8.506 RR0 received
+    8.506 Sent I frame Ns=0 (35 bytes)
+    8.554 RR1 received
+    8.554 Sent I frame Ns=1 (35 bytes)
+    8.603 RR0 received
+    8.603 Sent I frame Ns=0 (35 bytes)
+    8.651 RR1 received
+    8.651 Sent I frame Ns=1 (35 bytes)
+    8.699 RR0 received
+    8.699 Sent I frame Ns=0 (35 bytes)
+    8.747 RR1 received
+    8.747 Sent I frame Ns=1 (35 bytes)
+    8.797 RR0 received
+    8.797 Sent I frame Ns=0 (35 bytes)
+    8.845 RR1 received
+    8.845 Sent I frame Ns=1 (35 bytes)
+    8.893 RR0 received
+    8.893 Sent I frame Ns=0 (35 bytes)
+    8.941 RR1 received
+    8.941 Sent I frame Ns=1 (35 bytes)
+    8.989 RR0 received
+    8.989 Sent I frame Ns=0 (35 bytes)
+    9.037 RR1 received
+    9.037 Sent I frame Ns=1 (35 bytes)
+    9.085 RR0 received
+    9.085 Sent I frame Ns=0 (35 bytes)
+    9.132 RR1 received
+    9.133 Sent I frame Ns=1 (35 bytes)
+    9.180 RR0 received
+    9.180 Sent I frame Ns=0 (35 bytes)
+    9.228 RR1 received
+    9.228 Sent I frame Ns=1 (35 bytes)
+    9.276 RR0 received
+    9.276 Sent I frame Ns=0 (35 bytes)
+    9.324 RR1 received
+    9.324 Sent I frame Ns=1 (35 bytes)
+    9.372 RR0 received
+    9.372 Sent I frame Ns=0 (35 bytes)
+    9.420 RR1 received
+    9.420 Sent I frame Ns=1 (35 bytes)
+    9.469 RR0 received
+    9.469 Sent I frame Ns=0 (35 bytes)
+    9.517 RR1 received
+    9.517 Sent I frame Ns=1 (35 bytes)
+    9.565 RR0 received
+    9.565 Sent I frame Ns=0 (35 bytes)
+    9.613 RR1 received
+    9.613 Sent I frame Ns=1 (35 bytes)
+    9.661 RR0 received
+    9.661 Sent I frame Ns=0 (35 bytes)
+    9.709 RR1 received
+    9.709 Sent I frame Ns=1 (35 bytes)
+    9.756 RR0 received
+    9.756 Sent I frame Ns=0 (35 bytes)
+    9.804 RR1 received
+    9.804 Sent I frame Ns=1 (35 bytes)
+    9.852 RR0 received
+    9.852 Sent I frame Ns=0 (35 bytes)
+    9.900 RR1 received
+    9.900 Sent I frame Ns=1 (35 bytes)
+    9.948 RR0 received
+    9.948 Sent I frame Ns=0 (35 bytes)
+    9.996 RR1 received
+    9.996 Sent I frame Ns=1 (35 bytes)
+   10.044 RR0 received
+   10.044 Sent I frame Ns=0 (35 bytes)
+   10.092 RR1 received
+   10.092 Sent I frame Ns=1 (35 bytes)
+   10.140 RR0 received
+   10.140 Sent I frame Ns=0 (35 bytes)
+   10.189 RR1 received
+   10.189 Sent I frame Ns=1 (35 bytes)
+   10.237 RR0 received
+   10.237 Sent I frame Ns=0 (35 bytes)
+   10.285 RR1 received
+   10.285 Sent I frame Ns=1 (35 bytes)
+   10.332 RR0 received
+   10.333 Sent I frame Ns=0 (35 bytes)
+   10.380 RR1 received
+   10.380 Sent I frame Ns=1 (35 bytes)
+   10.428 RR0 received
+   10.428 Sent I frame Ns=0 (35 bytes)
+   10.476 RR1 received
+   10.476 Sent I frame Ns=1 (35 bytes)
+   10.524 RR0 received
+   10.524 Sent I frame Ns=0 (35 bytes)
+   10.572 RR1 received
+   10.572 Sent I frame Ns=1 (35 bytes)
+   10.620 RR0 received
+   10.620 Sent I frame Ns=0 (35 bytes)
+   10.668 RR1 received
+   10.668 Sent I frame Ns=1 (35 bytes)
+   10.716 RR0 received
+   10.716 Sent I frame Ns=0 (35 bytes)
+   10.764 RR1 received
+   10.764 Sent I frame Ns=1 (35 bytes)
+   10.812 RR0 received
+   10.812 Sent I frame Ns=0 (35 bytes)
+   10.860 RR1 received
+   10.860 Sent I frame Ns=1 (35 bytes)
+   10.907 RR0 received
+   10.907 Sent I frame Ns=0 (35 bytes)
+   10.955 RR1 received
+   10.955 Sent I frame Ns=1 (35 bytes)
+   11.003 RR0 received
+   11.003 Sent I frame Ns=0 (35 bytes)
+   11.051 RR1 received
+   11.051 Sent I frame Ns=1 (35 bytes)
+   11.099 RR0 received
+   11.099 Sent I frame Ns=0 (35 bytes)
+   11.147 RR1 received
+   11.147 Sent I frame Ns=1 (35 bytes)
+   11.196 RR0 received
+   11.196 Sent I frame Ns=0 (35 bytes)
+   11.244 RR1 received
+   11.244 Sent I frame Ns=1 (35 bytes)
+   11.292 RR0 received
+   11.292 Sent I frame Ns=0 (35 bytes)
+   11.340 RR1 received
+   11.340 Sent I frame Ns=1 (35 bytes)
+   11.388 RR0 received
+   11.388 Sent I frame Ns=0 (35 bytes)
+   11.436 RR1 received
+   11.436 Sent I frame Ns=1 (35 bytes)
+   11.484 RR0 received
+   11.484 Sent I frame Ns=0 (35 bytes)
+   11.531 RR1 received
+   11.531 Sent I frame Ns=1 (35 bytes)
+   11.579 RR0 received
+   11.579 Sent I frame Ns=0 (35 bytes)
+   11.627 RR1 received
+   11.627 Sent I frame Ns=1 (35 bytes)
+   11.676 RR0 received
+   11.676 Sent I frame Ns=0 (35 bytes)
+   11.724 RR1 received
+   11.724 Sent I frame Ns=1 (35 bytes)
+   11.772 RR0 received
+   11.772 Sent I frame Ns=0 (35 bytes)
+   11.820 RR1 received
+   11.820 Sent I frame Ns=1 (35 bytes)
+   11.868 RR0 received
+   11.868 Sent I frame Ns=0 (35 bytes)
+   11.916 RR1 received
+   11.916 Sent I frame Ns=1 (35 bytes)
+   11.964 RR0 received
+   11.964 Sent I frame Ns=0 (35 bytes)
+   12.012 RR1 received
+   12.012 Sent I frame Ns=1 (35 bytes)
+   12.060 RR0 received
+   12.060 Sent I frame Ns=0 (35 bytes)
+   12.107 RR1 received
+   12.107 Sent I frame Ns=1 (35 bytes)
+   12.156 RR0 received
+   12.156 Sent I frame Ns=0 (35 bytes)
+   12.204 RR1 received
+   12.204 Sent I frame Ns=1 (35 bytes)
+   12.252 RR0 received
+   12.252 Sent I frame Ns=0 (35 bytes)
+   12.300 RR1 received
+   12.300 Sent I frame Ns=1 (35 bytes)
+   12.348 RR0 received
+   12.348 Sent I frame Ns=0 (35 bytes)
+   12.396 RR1 received
+   12.396 Sent I frame Ns=1 (35 bytes)
+   12.444 RR0 received
+   12.444 Sent I frame Ns=0 (35 bytes)
+   12.492 RR1 received
+   12.492 Sent I frame Ns=1 (35 bytes)
+   12.540 RR0 received
+   12.540 Sent I frame Ns=0 (35 bytes)
+   12.588 RR1 received
+   12.588 Sent I frame Ns=1 (35 bytes)
+   12.636 RR0 received
+   12.636 Sent I frame Ns=0 (35 bytes)
+   12.684 RR1 received
+   12.684 Sent I frame Ns=1 (35 bytes)
+   12.731 RR0 received
+   12.731 Sent I frame Ns=0 (35 bytes)
+   12.779 RR1 received
+   12.779 Sent I frame Ns=1 (35 bytes)
+   12.827 RR0 received
+   12.827 Sent I frame Ns=0 (35 bytes)
+   12.875 RR1 received
+   12.875 Sent I frame Ns=1 (35 bytes)
+   12.923 RR0 received
+   12.923 Sent I frame Ns=0 (35 bytes)
+   12.973 RR1 received
+   12.973 Sent I frame Ns=1 (35 bytes)
+   13.022 RR0 received
+   13.022 Sent I frame Ns=0 (35 bytes)
+   13.070 RR1 received
+   13.070 Sent I frame Ns=1 (35 bytes)
+   13.118 RR0 received
+   13.118 Sent I frame Ns=0 (35 bytes)
+   13.166 RR1 received
+   13.166 Sent I frame Ns=1 (35 bytes)
+   13.214 RR0 received
+   13.214 Sent I frame Ns=0 (35 bytes)
+   13.262 RR1 received
+   13.262 Sent I frame Ns=1 (35 bytes)
+   13.310 RR0 received
+   13.310 Sent I frame Ns=0 (35 bytes)
+   13.357 RR1 received
+   13.358 Sent I frame Ns=1 (35 bytes)
+   13.405 RR0 received
+   13.405 Sent I frame Ns=0 (35 bytes)
+   13.453 RR1 received
+   13.453 Sent I frame Ns=1 (35 bytes)
+   13.501 RR0 received
+   13.501 Sent I frame Ns=0 (35 bytes)
+   13.550 RR1 received
+   13.550 Sent I frame Ns=1 (35 bytes)
+   13.598 RR0 received
+   13.598 Sent I frame Ns=0 (35 bytes)
+   13.646 RR1 received
+   13.646 Sent I frame Ns=1 (35 bytes)
+   13.694 RR0 received
+   13.694 Sent I frame Ns=0 (35 bytes)
+   13.742 RR1 received
+   13.742 Sent I frame Ns=1 (35 bytes)
+   13.790 RR0 received
+   13.790 Sent I frame Ns=0 (35 bytes)
+   13.839 RR1 received
+   13.839 Sent I frame Ns=1 (35 bytes)
+   13.887 RR0 received
+   13.887 Sent I frame Ns=0 (35 bytes)
+   13.935 RR1 received
+   13.935 Sent I frame Ns=1 (35 bytes)
+   13.982 RR0 received
+   13.983 Sent I frame Ns=0 (35 bytes)
+   14.030 RR1 received
+   14.030 Sent I frame Ns=1 (35 bytes)
+   14.078 RR0 received
+   14.078 Sent I frame Ns=0 (35 bytes)
+   14.126 RR1 received
+   14.126 Sent I frame Ns=1 (35 bytes)
+   14.174 RR0 received
+   14.174 Sent I frame Ns=0 (35 bytes)
+   14.222 RR1 received
+   14.222 Sent I frame Ns=1 (35 bytes)
+   14.270 RR0 received
+   14.270 Sent I frame Ns=0 (35 bytes)
+   14.318 RR1 received
+   14.318 Sent I frame Ns=1 (35 bytes)
+   14.366 RR0 received
+   14.366 Sent I frame Ns=0 (35 bytes)
+   14.415 RR1 received
+   14.415 Sent I frame Ns=1 (35 bytes)
+   14.463 RR0 received
+   14.463 Sent I frame Ns=0 (35 bytes)
+   14.511 RR1 received
+   14.511 Sent I frame Ns=1 (35 bytes)
+   14.559 RR0 received
+   14.559 Sent I frame Ns=0 (35 bytes)
+   14.606 RR1 received
+   14.606 Sent I frame Ns=1 (35 bytes)
+   14.654 RR0 received
+   14.654 Sent I frame Ns=0 (35 bytes)
+   14.702 RR1 received
+   14.702 Sent I frame Ns=1 (35 bytes)
+   14.750 RR0 received
+   14.750 Sent I frame Ns=0 (35 bytes)
+   14.799 RR1 received
+   14.799 Sent I frame Ns=1 (35 bytes)
+   14.847 RR0 received
+   14.847 Sent I frame Ns=0 (35 bytes)
+   14.895 RR1 received
+   14.895 Sent I frame Ns=1 (35 bytes)
+   14.943 RR0 received
+   14.943 Sent I frame Ns=0 (35 bytes)
+   14.991 RR1 received
+   14.991 Sent I frame Ns=1 (35 bytes)
+   15.039 RR0 received
+   15.039 Sent I frame Ns=0 (35 bytes)
+   15.087 RR1 received
+   15.087 Sent I frame Ns=1 (35 bytes)
+   15.135 RR0 received
+   15.135 Sent I frame Ns=0 (35 bytes)
+   15.182 RR1 received
+   15.183 Sent I frame Ns=1 (35 bytes)
+   15.230 RR0 received
+   15.230 Sent I frame Ns=0 (35 bytes)
+   15.278 RR1 received
+   15.278 Sent I frame Ns=1 (35 bytes)
+   15.326 RR0 received
+   15.326 Sent I frame Ns=0 (35 bytes)
+   15.375 RR1 received
+   15.375 Sent I frame Ns=1 (35 bytes)
+   15.423 RR0 received
+   15.423 Sent I frame Ns=0 (35 bytes)
+   15.471 RR1 received
+   15.471 Sent I frame Ns=1 (35 bytes)
+   15.521 RR0 received
+   15.521 Sent I frame Ns=0 (35 bytes)
+   15.569 RR1 received
+   15.569 Sent I frame Ns=1 (35 bytes)
+   15.618 RR0 received
+   15.618 Sent I frame Ns=0 (35 bytes)
+   15.667 RR1 received
+   15.667 Sent I frame Ns=1 (35 bytes)
+   15.715 RR0 received
+   15.715 Sent I frame Ns=0 (35 bytes)
+   15.763 RR1 received
+   15.763 Sent I frame Ns=1 (35 bytes)
+   15.812 RR0 received
+   15.812 Sent I frame Ns=0 (35 bytes)
+   15.860 RR1 received
+   15.860 Sent I frame Ns=1 (35 bytes)
+   15.907 RR0 received
+   15.908 Sent I frame Ns=0 (35 bytes)
+   15.955 RR1 received
+   15.955 Sent I frame Ns=1 (35 bytes)
+   16.004 RR0 received
+   16.004 Sent I frame Ns=0 (35 bytes)
+   16.052 RR1 received
+   16.052 Sent I frame Ns=1 (35 bytes)
+   16.101 RR0 received
+   16.101 Sent I frame Ns=0 (35 bytes)
+   16.149 RR1 received
+   16.149 Sent I frame Ns=1 (35 bytes)
+   16.199 RR0 received
+   16.199 Sent I frame Ns=0 (35 bytes)
+   16.247 RR1 received
+   16.247 Sent I frame Ns=1 (35 bytes)
+   16.296 RR0 received
+   16.296 Sent I frame Ns=0 (35 bytes)
+   16.345 RR1 received
+   16.345 Sent I frame Ns=1 (35 bytes)
+   16.393 RR0 received
+   16.393 Sent I frame Ns=0 (35 bytes)
+   16.442 RR1 received
+   16.442 Sent I frame Ns=1 (35 bytes)
+   16.491 RR0 received
+   16.491 Sent I frame Ns=0 (35 bytes)
+   16.539 RR1 received
+   16.539 Sent I frame Ns=1 (35 bytes)
+   16.587 RR0 received
+   16.587 Sent I frame Ns=0 (35 bytes)
+   16.635 RR1 received
+   16.635 Sent I frame Ns=1 (35 bytes)
+   16.684 RR0 received
+   16.684 Sent I frame Ns=0 (35 bytes)
+   16.731 RR1 received
+   16.731 Sent I frame Ns=1 (35 bytes)
+   16.779 RR0 received
+   16.779 Sent I frame Ns=0 (35 bytes)
+   16.827 RR1 received
+   16.827 Sent I frame Ns=1 (35 bytes)
+   16.876 RR0 received
+   16.876 Sent I frame Ns=0 (35 bytes)
+   16.924 RR1 received
+   16.924 Sent I frame Ns=1 (35 bytes)
+   16.973 RR0 received
+   16.973 Sent I frame Ns=0 (35 bytes)
+   17.021 RR1 received
+   17.021 Sent I frame Ns=1 (27 bytes)
+   17.061 RR0 received
+   17.061 Sent I frame Ns=0 (20 bytes)
+   17.093 RR1 received
+   17.093 File sent (10968 bytes)
+   17.093 Statistics: 345 I frames sent, 0 retransmissions, 0 timeouts, 0 REJ received
+   17.093 Sent supervision frame: 7E 03 0B 08 7E 
+   17.103 DISC received
+   17.103 Sent supervision frame: 7E 01 07 06 7E 
+   17.103 TIMING t_data=16.565616 t_total=16.586688

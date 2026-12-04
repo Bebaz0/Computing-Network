@@ -1,0 +1,91 @@
+    0.003 
+    0.018 2026/11/08 19:52:34 socat[75429] N PTY is /dev/ttys006
+    0.018 2026/11/08 19:52:34 socat[75429] N PTY is /dev/ttys007
+    0.018 2026/11/08 19:52:34 socat[75429] N starting data transfer loop with FDs [5,5] and [7,7]
+    1.013 
+    1.026 2026/11/08 19:52:35 socat[75456] N PTY is /dev/ttys008
+    1.027 2026/11/08 19:52:35 socat[75456] N PTY is /dev/ttys009
+    1.027 2026/11/08 19:52:35 socat[75456] N starting data transfer loop with FDs [5,5] and [7,7]
+    2.019 
+    2.019 
+    2.019 Transmitter must open /tmp/ttyS10
+    2.019 Receiver must open /tmp/ttyS11
+    2.019 
+    2.019 The cable program is sensible to the following interactive commands:
+    2.019 --- help         : show this help
+    2.019 --- on           : connect the cable and data is exchanged (default state)
+    2.019 --- off          : disconnect the cable disabling data to be exchanged
+    2.020 --- ber <ber>    : add noise to data bits at a specified BER (default=0)
+    2.020 --- baud <rate>  : set baud rate, between 1200 and 115200 (default=9600)
+    2.020                    note that 10 bits are sent per byte (8-N-1)
+    2.020 --- prop <delay> : set the propagation delay in usec (0-1000000, default=0)
+    2.020                    will be approximated to an integer multiple of the byte
+    2.020                    delay (10 / baud_rate)
+    2.020 --- log <file>   : log transmitted data to file
+    2.020 --- endlog       : stop logging transmitted data
+    2.020 --- quit         : terminate the program
+    2.020 
+    2.020 IMPORTANT: Changing the baud rate or propagation delay while a transmission is
+    2.020            ongoing will result in losses.
+    2.020 
+    2.020 BAUD RATE: 9600
+    2.020 PROPAGATION DELAY SET TO 0 usec (DESIRED = 0 usec)
+    2.020 Could not set realtime-like priority on macOS: %s
+    2.021 : Permission denied
+    2.021 
+    2.021 Cable ready
+    2.021 
+  136.918 BER SET TO 0.000010
+  287.769 BER SET TO 0.000020
+  436.760 BER SET TO 0.000050
+  661.190 BER SET TO 0.000100
+  983.617 BER SET TO 0.000200
+ 1372.023 BER SET TO 0.000000
+ 1439.804 PROPAGATION DELAY SET TO 10416 usec (DESIRED = 10000 usec)
+ 1509.328 PROPAGATION DELAY SET TO 49999 usec (DESIRED = 50000 usec)
+ 1585.609 PROPAGATION DELAY SET TO 99999 usec (DESIRED = 100000 usec)
+ 1670.893 PROPAGATION DELAY SET TO 249999 usec (DESIRED = 250000 usec)
+ 1782.213 PROPAGATION DELAY SET TO 499999 usec (DESIRED = 500000 usec)
+ 1937.066 PROPAGATION DELAY SET TO 999999 usec (DESIRED = 1000000 usec)
+ 2179.480 BAUD RATE: 4800
+ 2179.480 PROPAGATION DELAY SET TO 999999 usec (DESIRED = 1000000 usec)
+ 2179.814 PROPAGATION DELAY SET TO 0 usec (DESIRED = 0 usec)
+ 2306.373 BAUD RATE: 9600
+ 2306.373 PROPAGATION DELAY SET TO 0 usec (DESIRED = 0 usec)
+ 2374.176 BAUD RATE: 19200
+ 2374.176 PROPAGATION DELAY SET TO 0 usec (DESIRED = 0 usec)
+ 2412.440 BAUD RATE: 38400
+ 2412.440 PROPAGATION DELAY SET TO 0 usec (DESIRED = 0 usec)
+ 2435.923 BAUD RATE: 57600
+ 2435.923 PROPAGATION DELAY SET TO 0 usec (DESIRED = 0 usec)
+ 2454.555 BAUD RATE: 115200
+ 2454.555 PROPAGATION DELAY SET TO 0 usec (DESIRED = 0 usec)
+ 2468.301 BAUD RATE: 4800
+ 2468.301 PROPAGATION DELAY SET TO 0 usec (DESIRED = 0 usec)
+ 2468.639 PROPAGATION DELAY SET TO 49999 usec (DESIRED = 50000 usec)
+ 2603.698 BAUD RATE: 9600
+ 2603.698 PROPAGATION DELAY SET TO 49999 usec (DESIRED = 50000 usec)
+ 2679.968 BAUD RATE: 19200
+ 2679.968 PROPAGATION DELAY SET TO 49999 usec (DESIRED = 50000 usec)
+ 2726.837 BAUD RATE: 38400
+ 2726.837 PROPAGATION DELAY SET TO 49999 usec (DESIRED = 50000 usec)
+ 2759.003 BAUD RATE: 57600
+ 2759.004 PROPAGATION DELAY SET TO 49999 usec (DESIRED = 50000 usec)
+ 2786.258 BAUD RATE: 115200
+ 2786.258 PROPAGATION DELAY SET TO 49999 usec (DESIRED = 50000 usec)
+ 2808.587 BAUD RATE: 1200
+ 2808.587 PROPAGATION DELAY SET TO 49999 usec (DESIRED = 50000 usec)
+ 2808.929 PROPAGATION DELAY SET TO 0 usec (DESIRED = 0 usec)
+ 3553.964 BAUD RATE: 2400
+ 3553.966 PROPAGATION DELAY SET TO 0 usec (DESIRED = 0 usec)
+ 4006.059 BAUD RATE: 9600
+ 4006.060 PROPAGATION DELAY SET TO 0 usec (DESIRED = 0 usec)
+ 4571.811 END OF THE PROGRAM
+ 4571.833 2026/11/08 21:08:46 socat[75429] N socat_signal(): handling signal 15
+ 4571.833 2026/11/08 21:08:46 socat[75456] N socat_signal(): handling signal 15
+ 4571.833 2026/11/08 21:08:46 socat[75429] W exiting on signal 15
+ 4571.833 2026/11/08 21:08:46 socat[75429] N socat_signal(): finishing signal 15
+ 4571.833 2026/11/08 21:08:46 socat[75456] W exiting on signal 15
+ 4571.833 2026/11/08 21:08:46 socat[75429] N exit(143)
+ 4571.833 2026/11/08 21:08:46 socat[75456] N socat_signal(): finishing signal 15
+ 4571.833 2026/11/08 21:08:46 socat[75456] N exit(143)

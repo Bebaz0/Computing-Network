@@ -1,0 +1,108 @@
+    0.516 Starting link-layer protocol application
+    0.516   - Serial port: /tmp/ttyS10
+    0.516   - Role: tx
+    0.516   - Baudrate: 9600
+    0.516   - Number of tries: 3
+    0.516   - Timeout: 4
+    0.516   - Filename: penguin.gif
+    0.518 Serial port /tmp/ttyS10 opened
+    0.518 Sent supervision frame: 7E 03 03 00 7E 
+    0.528 UA received
+    0.528 Sent I frame Ns=0 (20 bytes)
+    0.560 RR1 received
+    0.561 Sent I frame Ns=1 (1000 bytes)
+    1.620 REJ1 received
+    1.620 Sent I frame Ns=1 (1000 bytes)
+    2.679 RR0 received
+    2.679 Sent I frame Ns=0 (1000 bytes)
+    3.739 RR1 received
+    3.740 Sent I frame Ns=1 (1000 bytes)
+    4.801 REJ1 received
+    4.801 Sent I frame Ns=1 (1000 bytes)
+    5.862 REJ1 received
+    5.863 Sent I frame Ns=1 (1000 bytes)
+    6.924 RR0 received
+    6.924 Sent I frame Ns=0 (1000 bytes)
+    7.981 REJ0 received
+    7.981 Sent I frame Ns=0 (1000 bytes)
+    9.038 RR1 received
+    9.039 Sent I frame Ns=1 (1000 bytes)
+   10.101 REJ1 received
+   10.101 Sent I frame Ns=1 (1000 bytes)
+   11.164 REJ1 received
+   11.164 Sent I frame Ns=1 (1000 bytes)
+   12.226 REJ1 received
+   12.226 Sent I frame Ns=1 (1000 bytes)
+   13.288 REJ1 received
+   13.289 Sent I frame Ns=1 (1000 bytes)
+   14.351 REJ1 received
+   14.351 Sent I frame Ns=1 (1000 bytes)
+   15.413 REJ1 received
+   15.414 Sent I frame Ns=1 (1000 bytes)
+   16.081 REJ1 received
+   16.240 Sent I frame Ns=1 (1000 bytes)
+   17.533 REJ1 received
+   17.533 Sent I frame Ns=1 (1000 bytes)
+   18.596 REJ1 received
+   18.596 Sent I frame Ns=1 (1000 bytes)
+   19.658 RR0 received
+   19.659 Sent I frame Ns=0 (1000 bytes)
+   20.719 REJ0 received
+   20.719 Sent I frame Ns=0 (1000 bytes)
+   21.779 REJ0 received
+   21.779 Sent I frame Ns=0 (1000 bytes)
+   22.839 REJ0 received
+   22.840 Sent I frame Ns=0 (1000 bytes)
+   23.900 REJ0 received
+   23.900 Sent I frame Ns=0 (1000 bytes)
+   24.960 RR1 received
+   24.961 Sent I frame Ns=1 (1000 bytes)
+   26.014 REJ1 received
+   26.015 Sent I frame Ns=1 (1000 bytes)
+   27.069 REJ1 received
+   27.069 Sent I frame Ns=1 (1000 bytes)
+   28.123 REJ1 received
+   28.123 Sent I frame Ns=1 (1000 bytes)
+   29.177 REJ1 received
+   29.177 Sent I frame Ns=1 (1000 bytes)
+   30.231 REJ1 received
+   30.231 Sent I frame Ns=1 (1000 bytes)
+   31.285 REJ1 received
+   31.286 Sent I frame Ns=1 (1000 bytes)
+   32.339 REJ1 received
+   32.339 Sent I frame Ns=1 (1000 bytes)
+   33.394 REJ1 received
+   33.394 Sent I frame Ns=1 (1000 bytes)
+   34.448 REJ1 received
+   34.448 Sent I frame Ns=1 (1000 bytes)
+   35.502 RR0 received
+   35.502 Sent I frame Ns=0 (1000 bytes)
+   36.557 RR1 received
+   36.557 Sent I frame Ns=1 (1000 bytes)
+   37.616 REJ1 received
+   37.616 Sent I frame Ns=1 (1000 bytes)
+   38.674 REJ1 received
+   38.674 Sent I frame Ns=1 (1000 bytes)
+   39.732 REJ1 received
+   39.732 Sent I frame Ns=1 (1000 bytes)
+   40.791 REJ1 received
+   40.791 Sent I frame Ns=1 (1000 bytes)
+   41.849 REJ1 received
+   41.849 Sent I frame Ns=1 (1000 bytes)
+   42.907 REJ1 received
+   42.907 Sent I frame Ns=1 (1000 bytes)
+   43.966 REJ1 received
+   43.966 Sent I frame Ns=1 (1000 bytes)
+   45.024 REJ1 received
+   45.024 Sent I frame Ns=1 (1000 bytes)
+   49.029 Timeout waiting for RR (try 1/4)
+   49.029 Sent I frame Ns=1 (1000 bytes)
+   50.087 REJ1 received
+   50.087 Sent I frame Ns=1 (1000 bytes)
+   51.146 REJ1 received
+   51.146 Too many REJ (10), giving up
+   51.146 Transfer failed (DATA)
+   51.146 Statistics: 46 I frames sent, 36 retransmissions, 1 timeouts, 36 REJ received
+   51.146 Sent supervision frame: 7E 03 0B 08 7E 
+   51.156 DISC received
+   51.156 Sent supervision frame: 7E 01 07 06 7E 

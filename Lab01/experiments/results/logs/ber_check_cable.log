@@ -1,0 +1,47 @@
+    0.004 
+    0.014 2026/11/08 22:08:56 socat[86129] N PTY is /dev/ttys002
+    0.014 2026/11/08 22:08:56 socat[86129] N PTY is /dev/ttys003
+    0.014 2026/11/08 22:08:56 socat[86129] N starting data transfer loop with FDs [5,5] and [7,7]
+    1.013 
+    1.031 2026/11/08 22:08:57 socat[86131] N PTY is /dev/ttys005
+    1.032 2026/11/08 22:08:58 socat[86131] N PTY is /dev/ttys006
+    1.032 2026/11/08 22:08:58 socat[86131] N starting data transfer loop with FDs [5,5] and [7,7]
+    2.028 
+    2.028 
+    2.028 Transmitter must open /tmp/ttyS10
+    2.028 Receiver must open /tmp/ttyS11
+    2.028 
+    2.028 The cable program is sensible to the following interactive commands:
+    2.028 --- help         : show this help
+    2.028 --- on           : connect the cable and data is exchanged (default state)
+    2.028 --- off          : disconnect the cable disabling data to be exchanged
+    2.028 --- ber <ber>    : add noise to data bits at a specified BER (default=0)
+    2.028 --- baud <rate>  : set baud rate, between 1200 and 115200 (default=9600)
+    2.028                    note that 10 bits are sent per byte (8-N-1)
+    2.028 --- prop <delay> : set the propagation delay in usec (0-1000000, default=0)
+    2.028                    will be approximated to an integer multiple of the byte
+    2.029                    delay (10 / baud_rate)
+    2.029 --- log <file>   : log transmitted data to file
+    2.029 --- endlog       : stop logging transmitted data
+    2.029 --- quit         : terminate the program
+    2.029 
+    2.029 IMPORTANT: Changing the baud rate or propagation delay while a transmission is
+    2.029            ongoing will result in losses.
+    2.029 
+    2.029 BAUD RATE: 9600
+    2.029 PROPAGATION DELAY SET TO 0 usec (DESIRED = 0 usec)
+    2.029 Could not set realtime-like priority on macOS: %s
+    2.030 : Permission denied
+    2.030 
+    2.030 Cable ready
+    2.030 
+    2.056 BER SET TO 0.000200
+ 1319.666 END OF THE PROGRAM
+ 1319.685 2026/11/08 22:30:56 socat[86129] N socat_signal(): handling signal 15
+ 1319.685 2026/11/08 22:30:56 socat[86131] N socat_signal(): handling signal 15
+ 1319.685 2026/11/08 22:30:56 socat[86129] W exiting on signal 15
+ 1319.685 2026/11/08 22:30:56 socat[86131] W exiting on signal 15
+ 1319.685 2026/11/08 22:30:56 socat[86131] N socat_signal(): finishing signal 15
+ 1319.685 2026/11/08 22:30:56 socat[86129] N socat_signal(): finishing signal 15
+ 1319.685 2026/11/08 22:30:56 socat[86131] N exit(143)
+ 1319.685 2026/11/08 22:30:56 socat[86129] N exit(143)

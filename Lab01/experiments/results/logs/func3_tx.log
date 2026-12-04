@@ -1,0 +1,16 @@
+    0.010 Starting link-layer protocol application
+    0.010   - Serial port: /tmp/ttyS10
+    0.010   - Role: tx
+    0.010   - Baudrate: 9600
+    0.010   - Number of tries: 3
+    0.010   - Timeout: 4
+    0.010   - Filename: penguin.gif
+    0.011 Serial port /tmp/ttyS10 opened
+    0.011 Sent supervision frame: 7E 03 03 00 7E 
+    4.014 No valid UA (try 1/4)
+    4.014 Sent supervision frame: 7E 03 03 00 7E 
+    8.018 No valid UA (try 2/4)
+    8.018 Sent supervision frame: 7E 03 03 00 7E 
+   12.021 No valid UA (try 3/4)
+   12.021 Sent supervision frame: 7E 03 03 00 7E 
+   16.026 No valid UA (try 4/4)

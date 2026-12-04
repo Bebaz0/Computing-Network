@@ -1,0 +1,62 @@
+    0.517 Starting link-layer protocol application
+    0.517   - Serial port: /tmp/ttyS10
+    0.517   - Role: tx
+    0.517   - Baudrate: 9600
+    0.517   - Number of tries: 3
+    0.517   - Timeout: 4
+    0.517   - Filename: penguin.gif
+    0.518 Serial port /tmp/ttyS10 opened
+    0.518 Sent supervision frame: 7E 03 03 00 7E 
+    0.527 UA received
+    0.527 Sent I frame Ns=0 (20 bytes)
+    0.560 RR1 received
+    0.560 Sent I frame Ns=1 (1000 bytes)
+    1.619 RR0 received
+    1.620 Sent I frame Ns=0 (1000 bytes)
+    2.679 REJ0 received
+    2.680 Sent I frame Ns=0 (1000 bytes)
+    3.740 REJ0 received
+    3.740 Sent I frame Ns=0 (1000 bytes)
+    4.800 RR1 received
+    4.800 Sent I frame Ns=1 (1000 bytes)
+    5.862 RR0 received
+    5.862 Sent I frame Ns=0 (1000 bytes)
+    6.919 REJ0 received
+    6.919 Sent I frame Ns=0 (1000 bytes)
+    7.976 REJ0 received
+    7.977 Sent I frame Ns=0 (1000 bytes)
+    9.034 RR1 received
+    9.034 Sent I frame Ns=1 (1000 bytes)
+   10.096 RR0 received
+   10.096 Sent I frame Ns=0 (1000 bytes)
+   11.156 RR1 received
+   11.157 Sent I frame Ns=1 (1000 bytes)
+   12.211 REJ1 received
+   12.211 Sent I frame Ns=1 (1000 bytes)
+   13.265 RR0 received
+   13.265 Sent I frame Ns=0 (1000 bytes)
+   14.320 REJ0 received
+   14.320 Sent I frame Ns=0 (1000 bytes)
+   15.375 REJ0 received
+   15.376 Sent I frame Ns=0 (1000 bytes)
+   16.430 REJ0 received
+   16.431 Sent I frame Ns=0 (1000 bytes)
+   17.486 REJ0 received
+   17.486 Sent I frame Ns=0 (1000 bytes)
+   18.541 REJ0 received
+   18.541 Sent I frame Ns=0 (1000 bytes)
+   19.596 REJ0 received
+   19.596 Sent I frame Ns=0 (1000 bytes)
+   20.652 REJ0 received
+   20.652 Sent I frame Ns=0 (1000 bytes)
+   21.707 REJ0 received
+   21.707 Sent I frame Ns=0 (1000 bytes)
+   22.762 REJ0 received
+   22.762 Sent I frame Ns=0 (1000 bytes)
+   23.817 REJ0 received
+   23.817 Too many REJ (10), giving up
+   23.817 Transfer failed (DATA)
+   23.817 Statistics: 23 I frames sent, 14 retransmissions, 0 timeouts, 15 REJ received
+   23.817 Sent supervision frame: 7E 03 0B 08 7E 
+   23.827 DISC received
+   23.827 Sent supervision frame: 7E 01 07 06 7E 

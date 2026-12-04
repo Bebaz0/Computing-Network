@@ -1,0 +1,49 @@
+    0.286 
+    0.314 2026/11/08 19:51:05 socat[75225] N PTY is /dev/ttys006
+    0.314 2026/11/08 19:51:05 socat[75225] N PTY is /dev/ttys007
+    0.314 2026/11/08 19:51:05 socat[75225] N starting data transfer loop with FDs [5,5] and [7,7]
+    1.300 
+    1.317 2026/11/08 19:51:06 socat[75229] N PTY is /dev/ttys008
+    1.317 2026/11/08 19:51:06 socat[75229] N PTY is /dev/ttys009
+    1.317 2026/11/08 19:51:06 socat[75229] N starting data transfer loop with FDs [5,5] and [7,7]
+    2.311 
+    2.311 
+    2.311 Transmitter must open /tmp/ttyS10
+    2.311 Receiver must open /tmp/ttyS11
+    2.311 
+    2.311 The cable program is sensible to the following interactive commands:
+    2.311 --- help         : show this help
+    2.311 --- on           : connect the cable and data is exchanged (default state)
+    2.311 --- off          : disconnect the cable disabling data to be exchanged
+    2.311 --- ber <ber>    : add noise to data bits at a specified BER (default=0)
+    2.311 --- baud <rate>  : set baud rate, between 1200 and 115200 (default=9600)
+    2.311                    note that 10 bits are sent per byte (8-N-1)
+    2.311 --- prop <delay> : set the propagation delay in usec (0-1000000, default=0)
+    2.311                    will be approximated to an integer multiple of the byte
+    2.311                    delay (10 / baud_rate)
+    2.311 --- log <file>   : log transmitted data to file
+    2.311 --- endlog       : stop logging transmitted data
+    2.311 --- quit         : terminate the program
+    2.311 
+    2.311 IMPORTANT: Changing the baud rate or propagation delay while a transmission is
+    2.311            ongoing will result in losses.
+    2.311 
+    2.312 BAUD RATE: 9600
+    2.312 PROPAGATION DELAY SET TO 0 usec (DESIRED = 0 usec)
+    2.312 Could not set realtime-like priority on macOS: %s
+    2.312 : Permission denied
+    2.312 
+    2.312 Cable ready
+    2.312 
+   29.315 PROPAGATION DELAY SET TO 99999 usec (DESIRED = 100000 usec)
+   46.634 PROPAGATION DELAY SET TO 0 usec (DESIRED = 0 usec)
+   46.969 BER SET TO 0.000050
+   73.268 END OF THE PROGRAM
+   73.295 2026/11/08 19:52:18 socat[75229] N socat_signal(): handling signal 15
+   73.295 2026/11/08 19:52:18 socat[75225] N socat_signal(): handling signal 15
+   73.295 2026/11/08 19:52:18 socat[75225] W exiting on signal 15
+   73.295 2026/11/08 19:52:18 socat[75229] W exiting on signal 15
+   73.295 2026/11/08 19:52:18 socat[75225] N socat_signal(): finishing signal 15
+   73.295 2026/11/08 19:52:18 socat[75229] N socat_signal(): finishing signal 15
+   73.295 2026/11/08 19:52:18 socat[75225] N exit(143)
+   73.295 2026/11/08 19:52:18 socat[75229] N exit(143)

@@ -1,0 +1,62 @@
+    0.513 Starting link-layer protocol application
+    0.513   - Serial port: /tmp/ttyS10
+    0.513   - Role: tx
+    0.513   - Baudrate: 9600
+    0.513   - Number of tries: 3
+    0.513   - Timeout: 4
+    0.513   - Filename: penguin.gif
+    0.513 Serial port /tmp/ttyS10 opened
+    0.513 Sent supervision frame: 7E 03 03 00 7E 
+    0.523 UA received
+    0.523 Sent I frame Ns=0 (20 bytes)
+    0.556 RR1 received
+    0.556 Sent I frame Ns=1 (1000 bytes)
+    1.615 RR0 received
+    1.615 Sent I frame Ns=0 (1000 bytes)
+    2.675 RR1 received
+    2.676 Sent I frame Ns=1 (1000 bytes)
+    3.737 RR0 received
+    3.737 Sent I frame Ns=0 (1000 bytes)
+    4.794 REJ0 received
+    4.794 Sent I frame Ns=0 (1000 bytes)
+    5.851 REJ0 received
+    5.851 Sent I frame Ns=0 (1000 bytes)
+    6.909 RR1 received
+    6.909 Sent I frame Ns=1 (1000 bytes)
+    7.971 RR0 received
+    7.971 Sent I frame Ns=0 (1000 bytes)
+    9.032 REJ0 received
+    9.032 Sent I frame Ns=0 (1000 bytes)
+   10.092 RR1 received
+   10.092 Sent I frame Ns=1 (1000 bytes)
+   11.146 RR0 received
+   11.147 Sent I frame Ns=0 (1000 bytes)
+   12.201 REJ0 received
+   12.201 Sent I frame Ns=0 (1000 bytes)
+   13.257 REJ0 received
+   13.257 Sent I frame Ns=0 (1000 bytes)
+   14.312 REJ0 received
+   14.312 Sent I frame Ns=0 (1000 bytes)
+   15.367 RR1 received
+   15.367 Sent I frame Ns=1 (1000 bytes)
+   16.425 RR0 received
+   16.426 Sent I frame Ns=0 (1000 bytes)
+   17.484 REJ0 received
+   17.484 Sent I frame Ns=0 (1000 bytes)
+   18.542 RR1 received
+   18.542 Sent I frame Ns=1 (1000 bytes)
+   19.610 REJ1 received
+   19.610 Sent I frame Ns=1 (1000 bytes)
+   20.677 REJ1 received
+   20.677 Sent I frame Ns=1 (1000 bytes)
+   21.745 RR0 received
+   21.745 Sent I frame Ns=0 (4 bytes)
+   21.761 RR1 received
+   21.761 Sent I frame Ns=1 (20 bytes)
+   21.793 RR0 received
+   21.793 File sent (10968 bytes)
+   21.793 Statistics: 23 I frames sent, 9 retransmissions, 0 timeouts, 9 REJ received
+   21.793 Sent supervision frame: 7E 03 0B 08 7E 
+   21.803 DISC received
+   21.804 Sent supervision frame: 7E 01 07 06 7E 
+   21.804 TIMING t_data=21.269745 t_total=21.290767

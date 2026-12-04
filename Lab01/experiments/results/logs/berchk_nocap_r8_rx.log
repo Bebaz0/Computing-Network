@@ -1,0 +1,108 @@
+    0.008 Starting link-layer protocol application
+    0.008   - Serial port: /tmp/ttyS11
+    0.008   - Role: rx
+    0.008   - Baudrate: 9600
+    0.008   - Number of tries: 3
+    0.008   - Timeout: 4
+    0.008   - Filename: /Users/bebaz/Computing-Network/Lab01/experiments/results/rx_tmp.gif
+    0.008 Serial port /tmp/ttyS11 opened
+    0.519 Sent supervision frame: 7E 03 07 04 7E 
+    0.552 Received I frame Ns=0 (20 bytes)
+    0.552 Sent supervision frame: 7E 03 AB A8 7E 
+    0.552 Receiving file penguin.gif
+    0.552 File size: 10968 bytes
+    1.611 BCC2 error in I frame Ns=1
+    1.611 Sent supervision frame: 7E 03 55 56 7E 
+    2.670 Received I frame Ns=1 (1000 bytes)
+    2.671 Sent supervision frame: 7E 03 AA A9 7E 
+    3.731 BCC2 error in I frame Ns=0
+    3.731 Sent supervision frame: 7E 03 54 57 7E 
+    4.791 Received I frame Ns=0 (1000 bytes)
+    4.791 Sent supervision frame: 7E 03 AB A8 7E 
+    5.853 BCC2 error in I frame Ns=1
+    5.853 Sent supervision frame: 7E 03 55 56 7E 
+    6.914 BCC2 error in I frame Ns=1
+    6.914 Sent supervision frame: 7E 03 55 56 7E 
+    7.976 Received I frame Ns=1 (1000 bytes)
+    7.976 Sent supervision frame: 7E 03 AA A9 7E 
+    9.033 Received I frame Ns=0 (1000 bytes)
+    9.033 Sent supervision frame: 7E 03 AB A8 7E 
+   10.096 Received I frame Ns=1 (1000 bytes)
+   10.096 Sent supervision frame: 7E 03 AA A9 7E 
+   11.156 BCC2 error in I frame Ns=0
+   11.156 Sent supervision frame: 7E 03 54 57 7E 
+   12.216 BCC2 error in I frame Ns=0
+   12.216 Sent supervision frame: 7E 03 54 57 7E 
+   13.277 BCC2 error in I frame Ns=0
+   13.277 Sent supervision frame: 7E 03 54 57 7E 
+   14.337 BCC2 error in I frame Ns=0
+   14.337 Sent supervision frame: 7E 03 54 57 7E 
+   15.398 Received I frame Ns=0 (1000 bytes)
+   15.398 Sent supervision frame: 7E 03 AB A8 7E 
+   16.452 BCC2 error in I frame Ns=1
+   16.452 Sent supervision frame: 7E 03 55 56 7E 
+   17.506 BCC2 error in I frame Ns=1
+   17.506 Sent supervision frame: 7E 03 55 56 7E 
+   18.560 BCC2 error in I frame Ns=1
+   18.560 Sent supervision frame: 7E 03 55 56 7E 
+   19.614 BCC2 error in I frame Ns=1
+   19.614 Sent supervision frame: 7E 03 55 56 7E 
+   20.668 BCC2 error in I frame Ns=1
+   20.669 Sent supervision frame: 7E 03 55 56 7E 
+   21.723 BCC2 error in I frame Ns=1
+   21.723 Sent supervision frame: 7E 03 55 56 7E 
+   22.777 BCC2 error in I frame Ns=1
+   22.777 Sent supervision frame: 7E 03 55 56 7E 
+   23.831 BCC2 error in I frame Ns=1
+   23.831 Sent supervision frame: 7E 03 55 56 7E 
+   24.885 Received I frame Ns=1 (1000 bytes)
+   24.885 Sent supervision frame: 7E 03 AA A9 7E 
+   25.940 BCC2 error in I frame Ns=0
+   25.940 Sent supervision frame: 7E 03 54 57 7E 
+   26.996 BCC2 error in I frame Ns=0
+   26.996 Sent supervision frame: 7E 03 54 57 7E 
+   28.051 BCC2 error in I frame Ns=0
+   28.051 Sent supervision frame: 7E 03 54 57 7E 
+   29.106 BCC2 error in I frame Ns=0
+   29.106 Sent supervision frame: 7E 03 54 57 7E 
+   30.161 BCC2 error in I frame Ns=0
+   30.161 Sent supervision frame: 7E 03 54 57 7E 
+   34.165 BCC2 error in I frame Ns=0
+   34.165 Sent supervision frame: 7E 03 54 57 7E 
+   35.220 BCC2 error in I frame Ns=0
+   35.221 Sent supervision frame: 7E 03 54 57 7E 
+   36.276 BCC2 error in I frame Ns=0
+   36.276 Sent supervision frame: 7E 03 54 57 7E 
+   37.331 BCC2 error in I frame Ns=0
+   37.331 Sent supervision frame: 7E 03 54 57 7E 
+   38.386 Received I frame Ns=0 (1000 bytes)
+   38.386 Sent supervision frame: 7E 03 AB A8 7E 
+   39.444 BCC2 error in I frame Ns=1
+   39.444 Sent supervision frame: 7E 03 55 56 7E 
+   40.503 Received I frame Ns=1 (1000 bytes)
+   40.503 Sent supervision frame: 7E 03 AA A9 7E 
+   41.561 BCC2 error in I frame Ns=0
+   41.561 Sent supervision frame: 7E 03 54 57 7E 
+   42.619 BCC2 error in I frame Ns=0
+   42.619 Sent supervision frame: 7E 03 54 57 7E 
+   43.678 BCC2 error in I frame Ns=0
+   43.678 Sent supervision frame: 7E 03 54 57 7E 
+   44.736 BCC2 error in I frame Ns=0
+   44.736 Sent supervision frame: 7E 03 54 57 7E 
+   45.794 Received I frame Ns=0 (1000 bytes)
+   45.795 Sent supervision frame: 7E 03 AB A8 7E 
+   46.862 BCC2 error in I frame Ns=1
+   46.862 Sent supervision frame: 7E 03 55 56 7E 
+   47.930 BCC2 error in I frame Ns=1
+   47.930 Sent supervision frame: 7E 03 55 56 7E 
+   48.998 Received I frame Ns=1 (1000 bytes)
+   48.998 Sent supervision frame: 7E 03 AA A9 7E 
+   49.013 Received I frame Ns=0 (4 bytes)
+   49.013 Sent supervision frame: 7E 03 AB A8 7E 
+   49.046 Received I frame Ns=1 (20 bytes)
+   49.046 Sent supervision frame: 7E 03 AA A9 7E 
+   49.046 File received OK (10968 bytes)
+   49.046 Statistics: 14 I frames received, 0 duplicates, 32 REJ sent
+   49.056 DISC received
+   49.056 Sent supervision frame: 7E 01 0B 0A 7E 
+   49.066 UA received

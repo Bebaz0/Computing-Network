@@ -1,0 +1,58 @@
+    0.514 Starting link-layer protocol application
+    0.514   - Serial port: /tmp/ttyS10
+    0.514   - Role: tx
+    0.514   - Baudrate: 9600
+    0.514   - Number of tries: 3
+    0.514   - Timeout: 4
+    0.514   - Filename: penguin.gif
+    0.514 Serial port /tmp/ttyS10 opened
+    0.514 Sent supervision frame: 7E 03 03 00 7E 
+    0.524 UA received
+    0.524 Sent I frame Ns=0 (20 bytes)
+    0.557 RR1 received
+    0.557 Sent I frame Ns=1 (1000 bytes)
+    1.616 RR0 received
+    1.616 Sent I frame Ns=0 (1000 bytes)
+    2.676 REJ0 received
+    2.677 Sent I frame Ns=0 (1000 bytes)
+    3.737 RR1 received
+    3.737 Sent I frame Ns=1 (1000 bytes)
+    4.798 REJ1 received
+    4.799 Sent I frame Ns=1 (1000 bytes)
+    5.860 REJ1 received
+    5.860 Sent I frame Ns=1 (1000 bytes)
+    6.921 REJ1 received
+    6.921 Sent I frame Ns=1 (1000 bytes)
+    7.983 REJ1 received
+    7.983 Sent I frame Ns=1 (1000 bytes)
+    9.044 RR0 received
+    9.044 Sent I frame Ns=0 (1000 bytes)
+   10.101 REJ0 received
+   10.102 Sent I frame Ns=0 (1000 bytes)
+   11.159 RR1 received
+   11.159 Sent I frame Ns=1 (1000 bytes)
+   12.221 REJ1 received
+   12.221 Sent I frame Ns=1 (1000 bytes)
+   13.284 REJ1 received
+   13.284 Sent I frame Ns=1 (1000 bytes)
+   14.346 REJ1 received
+   14.346 Sent I frame Ns=1 (1000 bytes)
+   15.409 REJ1 received
+   15.409 Sent I frame Ns=1 (1000 bytes)
+   16.471 REJ1 received
+   16.471 Sent I frame Ns=1 (1000 bytes)
+   17.534 REJ1 received
+   17.534 Sent I frame Ns=1 (1000 bytes)
+   18.596 REJ1 received
+   18.596 Sent I frame Ns=1 (1000 bytes)
+   19.659 REJ1 received
+   19.659 Sent I frame Ns=1 (1000 bytes)
+   20.721 REJ1 received
+   20.721 Sent I frame Ns=1 (1000 bytes)
+   21.784 REJ1 received
+   21.784 Too many REJ (10), giving up
+   21.784 Transfer failed (DATA)
+   21.784 Statistics: 21 I frames sent, 15 retransmissions, 0 timeouts, 16 REJ received
+   21.784 Sent supervision frame: 7E 03 0B 08 7E 
+   21.794 DISC received
+   21.794 Sent supervision frame: 7E 01 07 06 7E 

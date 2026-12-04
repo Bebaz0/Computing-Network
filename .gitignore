@@ -1,3 +1,10 @@
 # Build output and files produced by test runs
 Lab01/bin/
 Lab01/penguin-received.gif
+Lab01/experiments/build/*
+!Lab01/experiments/build/cable_rxcut.c
+!Lab01/experiments/build/norejcap/
+Lab01/experiments/build/norejcap/*
+!Lab01/experiments/build/norejcap/src/
+__pycache__/
+.DS_Store

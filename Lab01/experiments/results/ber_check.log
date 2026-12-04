@@ -1,0 +1,24 @@
+22:09:50 berchk_base_r1 integrity_fail 46.467677 sent 44 rej 29 to 1
+22:11:00 berchk_nocap_r1 ok 58.132256 sent 55 rej 40 to 1
+22:11:51 berchk_base_r2 integrity_fail 47.284361 sent 42 rej 26 to 2
+22:12:38 berchk_nocap_r2 integrity_fail 35.052075 sent 36 rej 22 to 0
+22:13:06 berchk_base_r3 tx_failed  sent 16 rej 14 to 0
+22:14:35 berchk_nocap_r3 integrity_fail 77.761369 sent 68 rej 51 to 3
+22:15:38 berchk_base_r4 tx_failed  sent 46 rej 36 to 1
+22:17:00 berchk_nocap_r4 integrity_fail 70.539512 sent 64 rej 48 to 2
+22:18:12 berchk_base_r5 tx_failed  sent 52 rej 39 to 2
+22:19:08 berchk_nocap_r5 ok 44.337491 sent 42 rej 27 to 1
+22:19:33 berchk_base_r6 tx_failed  sent 21 rej 16 to 0
+22:20:33 berchk_nocap_r6 integrity_fail 48.581283 sent 46 rej 31 to 1
+22:20:57 berchk_base_r7 tx_failed  sent 13 rej 11 to 0
+22:21:50 berchk_nocap_r7 ok 41.412452 sent 42 rej 28 to 0
+22:22:06 berchk_base_r8 tx_failed  sent 15 rej 13 to 0
+22:23:07 berchk_nocap_r8 ok 48.525948 sent 46 rej 31 to 1
+22:23:55 berchk_base_r9 integrity_fail 44.519745 sent 45 rej 31 to 0
+22:25:32 berchk_nocap_r9 integrity_fail 85.291647 sent 75 rej 58 to 3
+22:26:14 berchk_base_r10 tx_failed  sent 29 rej 24 to 0
+22:27:29 berchk_nocap_r10 tx_failed  sent 35 rej 22 to 4
+22:28:24 berchk_base_r11 integrity_fail 43.297927 sent 41 rej 26 to 1
+22:29:35 berchk_nocap_r11 ok 58.953086 sent 53 rej 37 to 2
+22:29:50 berchk_base_r12 tx_failed  sent 11 rej 10 to 0
+22:30:55 berchk_nocap_r12 ok 52.935360 sent 53 rej 39 to 0

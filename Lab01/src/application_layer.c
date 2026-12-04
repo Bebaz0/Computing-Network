@@ -13,8 +13,19 @@
 #define C_END 3
 #define T_SIZE 0
 #define T_NAME 1
+#ifndef MAX_DATA
 #define MAX_DATA (MAX_PAYLOAD_SIZE - 3) // C L2 L1 + dados
+#endif
 
+#ifdef EFFICIENCY_TEST
+#include <time.h>
+static double nowSeconds(void)
+{
+    struct timespec ts;
+    clock_gettime(CLOCK_MONOTONIC, &ts);
+    return ts.tv_sec + ts.tv_nsec / 1e9;
+}
+#endif
 
 static int buildControlPacket(unsigned char C, long size, const char *name, unsigned char *pkt)
 {
@@ -61,6 +72,9 @@ void applicationLayer(const char *serialPort, const char *role, int baudRate,
         long fileSize = ftell(f);
         rewind(f);
 
+#ifdef EFFICIENCY_TEST
+        double tTotalStart = nowSeconds();
+#endif
         if (llOpenTx(llParameters) < 0)
         {
             fclose(f);
@@ -68,6 +82,9 @@ void applicationLayer(const char *serialPort, const char *role, int baudRate,
         }
 
         int len = buildControlPacket(C_START, fileSize, filename, packet);
+#ifdef EFFICIENCY_TEST
+        double tDataStart = nowSeconds();
+#endif
         if (llSend(packet, len) < 0)
         {
             printf("Transfer failed (START)\n");
@@ -99,9 +116,15 @@ void applicationLayer(const char *serialPort, const char *role, int baudRate,
             llCloseTx();
             return;
         }
+#ifdef EFFICIENCY_TEST
+        double tDataEnd = nowSeconds();
+#endif
 
         printf("File sent (%ld bytes)\n", fileSize);
         llCloseTx();
+#ifdef EFFICIENCY_TEST
+        printf("TIMING t_data=%.6f t_total=%.6f\n", tDataEnd - tDataStart, nowSeconds() - tTotalStart);
+#endif
     }
     else if (strcmp(role, "rx") == 0)
     {

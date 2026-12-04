@@ -1,0 +1,165 @@
+Functional tests: C=9600, Tprop=0, K=997, penguin.gif (10968 bytes), timeout 4 s, 4 tries.
+
+=== Test 1: normal transfer
+Expected: complete, no errors
+Status: ok  Integrity: identical
+Elapsed (Tx start to Tx exit): 11.761 s  t_data=11.735398 t_total=11.756552
+Tx stats: I sent=14 retransmissions=0 timeouts=0 REJ received=0  SET sends=1
+Rx stats: I received=14 duplicates=0 REJ sent=0  Rx killed by harness=0
+Tx events (seconds since log start):
+        0.512   - Timeout: 4
+        0.513 Sent supervision frame: 7E 03 03 00 7E
+        0.524 UA received
+       12.259 File sent (10968 bytes)
+       12.259 Statistics: 14 I frames sent, 0 retransmissions, 0 timeouts, 0 REJ received
+       12.270 DISC received
+       12.270 TIMING t_data=11.735398 t_total=11.756552
+Rx events (seconds since log start):
+        0.010   - Timeout: 4
+        0.552 File size: 10968 bytes
+       12.256 File received OK (10968 bytes)
+       12.256 Statistics: 14 I frames received, 0 duplicates, 0 REJ sent
+       12.265 DISC received
+       12.276 UA received
+
+=== Test 2: cable off ~5 s mid-transfer
+Expected: timeout(s) and retransmission, then recovery
+Commands: off at t=3.34 s, on at t=8.38 s
+Status: ok  Integrity: identical
+Elapsed (Tx start to Tx exit): 20.830 s  t_data=20.800067 t_total=20.821353
+Tx stats: I sent=17 retransmissions=3 timeouts=2 REJ received=1  SET sends=1
+Rx stats: I received=14 duplicates=0 REJ sent=1  Rx killed by harness=0
+Tx events (seconds since log start):
+        0.517   - Timeout: 4
+        0.517 Sent supervision frame: 7E 03 03 00 7E
+        0.527 UA received
+        6.684 Timeout waiting for RR (try 1/4)
+       10.688 Timeout waiting for RR (try 2/4)
+       10.694 REJ1 received
+       21.327 File sent (10968 bytes)
+       21.327 Statistics: 17 I frames sent, 3 retransmissions, 2 timeouts, 1 REJ received
+       21.338 DISC received
+       21.338 TIMING t_data=20.800067 t_total=20.821353
+Rx events (seconds since log start):
+        0.008   - Timeout: 4
+        0.556 File size: 10968 bytes
+       10.690 BCC2 error in I frame Ns=1
+       21.324 File received OK (10968 bytes)
+       21.324 Statistics: 14 I frames received, 0 duplicates, 1 REJ sent
+       21.334 DISC received
+       21.344 UA received
+
+=== Test 3: Tx with no Rx running
+Expected: 4 SET sends, ~16 s, then exit
+Status: tx_failed  Integrity: NOT identical / no file
+Elapsed (Tx start to Tx exit): 16.027 s  t_data=n/a t_total=n/a
+Tx stats: I sent= retransmissions= timeouts= REJ received=  SET sends=4
+Rx stats: I received= duplicates= REJ sent=  Rx killed by harness=0
+Tx events (seconds since log start):
+        0.010   - Timeout: 4
+        0.011 Sent supervision frame: 7E 03 03 00 7E
+        4.014 No valid UA (try 1/4)
+        4.014 Sent supervision frame: 7E 03 03 00 7E
+        8.018 No valid UA (try 2/4)
+        8.018 Sent supervision frame: 7E 03 03 00 7E
+       12.021 No valid UA (try 3/4)
+       12.021 Sent supervision frame: 7E 03 03 00 7E
+       16.026 No valid UA (try 4/4)
+Rx events (seconds since log start):
+
+
+=== Test 4: cable off ~10 s mid-transfer
+Expected: several timeouts, recovery within 4 tries
+Commands: off at t=3.34 s, on at t=13.38 s
+Status: ok  Integrity: identical
+Elapsed (Tx start to Tx exit): 24.831 s  t_data=24.801272 t_total=24.822322
+Tx stats: I sent=18 retransmissions=4 timeouts=3 REJ received=1  SET sends=1
+Rx stats: I received=14 duplicates=0 REJ sent=1  Rx killed by harness=0
+Tx events (seconds since log start):
+        0.513   - Timeout: 4
+        0.514 Sent supervision frame: 7E 03 03 00 7E
+        0.524 UA received
+        6.678 Timeout waiting for RR (try 1/4)
+       10.682 Timeout waiting for RR (try 2/4)
+       14.686 Timeout waiting for RR (try 3/4)
+       14.692 REJ1 received
+       25.325 File sent (10968 bytes)
+       25.325 Statistics: 18 I frames sent, 4 retransmissions, 3 timeouts, 1 REJ received
+       25.335 DISC received
+       25.335 TIMING t_data=24.801272 t_total=24.822322
+Rx events (seconds since log start):
+        0.011   - Timeout: 4
+        0.553 File size: 10968 bytes
+       14.688 BCC2 error in I frame Ns=1
+       25.322 File received OK (10968 bytes)
+       25.322 Statistics: 14 I frames received, 0 duplicates, 1 REJ sent
+       25.332 DISC received
+       25.342 UA received
+
+=== Test 5: ber 5e-5 for a whole transfer
+Expected: REJs and retransmissions, identical file
+Status: ok  Integrity: identical
+Elapsed (Tx start to Tx exit): 24.245 s  t_data=20.212455 t_total=24.235585
+Tx stats: I sent=22 retransmissions=8 timeouts=0 REJ received=8  SET sends=2
+Rx stats: I received=14 duplicates=0 REJ sent=8  Rx killed by harness=0
+Tx events (seconds since log start):
+        0.512   - Timeout: 4
+        0.512 Sent supervision frame: 7E 03 03 00 7E
+        4.514 No valid UA (try 1/4)
+        4.515 Sent supervision frame: 7E 03 03 00 7E
+        4.525 UA received
+        5.616 REJ1 received
+        6.676 REJ1 received
+        7.735 REJ1 received
+        8.794 REJ1 received
+       10.914 REJ0 received
+       11.975 REJ0 received
+       13.035 REJ0 received
+       21.505 REJ1 received
+       24.737 File sent (10968 bytes)
+       24.737 Statistics: 22 I frames sent, 8 retransmissions, 0 timeouts, 8 REJ received
+       24.747 DISC received
+       24.747 TIMING t_data=20.212455 t_total=24.235585
+Rx events (seconds since log start):
+        0.011   - Timeout: 4
+        4.553 File size: 10968 bytes
+        5.613 BCC2 error in I frame Ns=1
+        6.672 BCC2 error in I frame Ns=1
+        7.731 BCC2 error in I frame Ns=1
+        8.791 BCC2 error in I frame Ns=1
+       10.910 BCC2 error in I frame Ns=0
+       11.971 BCC2 error in I frame Ns=0
+       13.031 BCC2 error in I frame Ns=0
+       21.501 BCC2 error in I frame Ns=1
+       24.734 File received OK (10968 bytes)
+       24.734 Statistics: 14 I frames received, 0 duplicates, 8 REJ sent
+       24.744 DISC received
+       24.754 UA received
+
+=== Test 6: Rx->Tx direction cut ~5 s mid-transfer (patched cable copy)
+Expected: timeout, retransmission, duplicate detected at Rx, RR resent
+Commands: rxoff at t=3.34 s, rxon at t=8.38 s
+Status: ok  Integrity: identical
+Elapsed (Tx start to Tx exit): 19.775 s  t_data=19.743697 t_total=19.766001
+Tx stats: I sent=16 retransmissions=2 timeouts=2 REJ received=0  SET sends=1
+Rx stats: I received=14 duplicates=2 REJ sent=0  Rx killed by harness=0
+Tx events (seconds since log start):
+        0.514   - Timeout: 4
+        0.514 Sent supervision frame: 7E 03 03 00 7E
+        0.525 UA received
+        6.682 Timeout waiting for RR (try 1/4)
+       10.686 Timeout waiting for RR (try 2/4)
+       20.269 File sent (10968 bytes)
+       20.269 Statistics: 16 I frames sent, 2 retransmissions, 2 timeouts, 0 REJ received
+       20.280 DISC received
+       20.280 TIMING t_data=19.743697 t_total=19.766001
+Rx events (seconds since log start):
+        0.012   - Timeout: 4
+        0.554 File size: 10968 bytes
+        7.739 Duplicate I frame Ns=1
+       11.743 Duplicate I frame Ns=1
+       20.265 File received OK (10968 bytes)
+       20.265 Statistics: 14 I frames received, 2 duplicates, 0 REJ sent
+       20.275 DISC received
+       20.287 UA received
+

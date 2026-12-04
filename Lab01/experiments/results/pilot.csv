@@ -1,0 +1,5 @@
+series,C,tprop_us,ber,K,rep,t_data,t_total,i_sent,retransmissions,timeouts,rej_received,i_received,duplicates,rej_sent,identical,status,actual_prop_us,rx_killed,wall_s
+pilot_ref,9600,0,0,997,1,11.735474,11.756675,14,0,0,0,14,0,0,1,ok,0,0,11.761
+pilot_ref,9600,0,0,997,2,11.735411,11.756302,14,0,0,0,14,0,0,1,ok,0,0,11.761
+pilot_prop,9600,100000,0,997,1,14.535448,14.956278,14,0,0,0,14,0,0,1,ok,99999,0,14.963
+pilot_ber,9600,0,5e-5,997,1,20.212561,24.236855,22,8,0,8,14,0,8,1,ok,0,0,24.246
