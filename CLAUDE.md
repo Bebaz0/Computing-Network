@@ -6,7 +6,7 @@ RCOM (Redes de Computadores, FEUP 2026/27) lab work, group of 2. Each lab lives 
 
 - `Lab01/` — serial-port data link protocol (finished, delivered). Its `Makefile` and `cable/` must not be changed; see `Lab01/README.txt`.
 - `Lab02/` — FTP download client + lab network configuration (current work).
-- `Lab02/resources/` — course material from Moodle: lab guide (`Lab2-Guide-v7.2-EN.pdf`, PT version too), `moodle-pages.md` (deadlines, FTP test servers, 1st class telnet guide, RFC list), `code-examples/` (`clientTCP.c`, `getip.c` to reuse), `gns3/` (MikroTik configs for a home GNS3 setup). Read these before answering questions about the lab.
+- `Lab02/resources/` — course material from Moodle: lab guide (`Lab2-Guide-v7.2-EN.pdf`, PT version too), `moodle-pages.md` (deadlines, FTP test servers, 1st class telnet guide, RFC list), `code-examples/` (`clientTCP.c`, `getip.c` to reuse), `gns3/` (MikroTik configs for a home GNS3 setup), `netlab/` (NetLab site `https://10.227.20.8`: patch panel jack map, console path through the rollover jacks 6/7, management IPs of the bench router/switch, reference RouterOS configs). Read these before answering questions about the lab.
 
 ## Lab machines (NetLab, room I322)
 
