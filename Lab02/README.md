@@ -6,9 +6,22 @@ FTP download application (Part 1) and lab network experiments 1 to 6 (Part 2), R
 
 | Folder | Contents |
 |---|---|
+| `download/` | FTP download application (Part 1) |
 | `resources/` | Lab guide (EN and PT), Moodle pages, code examples, GNS3 configs |
 | `experiments/` | One folder per experiment, plus bench photos |
 | `tools/` | Helpers used while running experiments |
+
+## Download application
+
+```
+cd download
+make
+./download ftp://[<user>:<password>@]<host>/<url-path>
+```
+
+The file is saved in the current directory. If something fails, the program says in which phase. `make test` checks the URL and reply parsers without network.
+
+The path is sent to the server with its leading `/`, so `ftp://rcom:rcom@ftp.netlab.fe.up.pt/var/ftp/pipe.txt` asks for `/var/ftp/pipe.txt`.
 
 ## How we work on the benches
 

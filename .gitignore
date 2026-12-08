@@ -6,5 +6,7 @@ Lab01/experiments/build/*
 !Lab01/experiments/build/norejcap/
 Lab01/experiments/build/norejcap/*
 !Lab01/experiments/build/norejcap/src/
+Lab02/download/download
+Lab02/download/test_download
 __pycache__/
 .DS_Store
