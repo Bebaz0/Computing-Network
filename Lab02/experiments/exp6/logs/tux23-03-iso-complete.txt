@@ -1,0 +1,14 @@
+# Complete ISO download on tux23, 2026-12-08 13:18-13:27, before the captures (last lines of the output)
+> RETR /pub/ubuntu-26.04-desktop-amd64.iso
+< 150 Opening BINARY mode data connection for /pub/ubuntu-26.04-desktop-amd64.iso (6518974464 bytes)
+< 226 Transfer complete
+> QUIT 
+< 221 Goodbye.
+Saved ubuntu-26.04-desktop-amd64.iso: 6518974464 bytes in 554.180 s (94.11 Mbit/s)
+if_e1 received 6816132054
+total 6366192
+-rw-rw-r-- 1 netedu netedu 6518974464 Dec  8 13:27 ubuntu-26.04-desktop-amd64.iso
+487f87faaf547ea30e0aba4d5b53346292571256b25333a978db1692bcee9dd2  ubuntu-26.04-desktop-amd64.iso
+
+# https://releases.ubuntu.com/26.04/SHA256SUMS
+487f87faaf547ea30e0aba4d5b53346292571256b25333a978db1692bcee9dd2 *ubuntu-26.04-desktop-amd64.iso

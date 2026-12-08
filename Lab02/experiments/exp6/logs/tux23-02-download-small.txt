@@ -1,0 +1,33 @@
+$ ./download ftp://ftp.netlab.fe.up.pt/pipe.txt
+* ftp.netlab.fe.up.pt is 172.16.1.10
+< 220 ProFTPD Server (Debian) [::ffff:172.16.1.10]
+> USER anonymous
+< 331 Anonymous login ok, send your complete email address as your password
+> PASS ****
+< 230 Anonymous access granted, restrictions apply
+> TYPE I
+< 200 Type set to I
+> PASV 
+< 227 Entering Passive Mode (172,16,1,10,143,219).
+* data connection to 172.16.1.10:36827
+> RETR /pipe.txt
+< 150 Opening BINARY mode data connection for /pipe.txt (141 bytes)
+< 226 Transfer complete
+> QUIT 
+< 221 Goodbye.
+Saved pipe.txt: 141 bytes in 0.000 s (76.18 Mbit/s)
+
+$ ls -l pipe.txt
+-rw-rw-r-- 1 netedu netedu 141 Dec  8 14:04 pipe.txt
+
+$ cat pipe.txt
+
+                           0
+                        0
+     ______________    0 o
+   ()______________) o
+    
+PESSOAL DO SERVER NAO APAGUEM
+
+$ curl -s ftp://ftp.netlab.fe.up.pt/pipe.txt | cmp - pipe.txt && echo identical
+identical

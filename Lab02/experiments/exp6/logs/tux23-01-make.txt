@@ -1,0 +1,2 @@
+$ make
+gcc -Wall -Wextra -O2 -o download download.c

@@ -1,0 +1,17 @@
+start 14:05:48.011
+$ timeout -s INT 75 ./download ftp://ftp.netlab.fe.up.pt/pub/ubuntu-26.04-desktop-amd64.iso
+* ftp.netlab.fe.up.pt is 172.16.1.10
+< 220 ProFTPD Server (Debian) [::ffff:172.16.1.10]
+> USER anonymous
+< 331 Anonymous login ok, send your complete email address as your password
+> PASS ****
+< 230 Anonymous access granted, restrictions apply
+> TYPE I
+< 200 Type set to I
+> PASV 
+< 227 Entering Passive Mode (172,16,1,10,180,33).
+* data connection to 172.16.1.10:46113
+> RETR /pub/ubuntu-26.04-desktop-amd64.iso
+< 150 Opening BINARY mode data connection for /pub/ubuntu-26.04-desktop-amd64.iso (6518974464 bytes)
+(stopped after 75 s) 14:07:03.015
+-rw-rw-r-- 1 netedu netedu 836112384 Dec  8 14:07 ubuntu-26.04-desktop-amd64.iso
