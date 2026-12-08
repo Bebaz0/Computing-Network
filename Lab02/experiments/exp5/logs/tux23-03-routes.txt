@@ -1,0 +1,22 @@
+$ ip route get 10.227.20.3
+10.227.20.3 dev if_mng src 10.227.20.23 uid 1001 
+    cache 
+$ ip route get 172.16.1.10
+172.16.1.10 via 172.16.20.254 dev if_e1 src 172.16.20.1 uid 1001 
+    cache 
+$ ip route
+default via 10.227.20.254 dev if_mng 
+10.227.20.0/24 dev if_mng proto kernel scope link src 10.227.20.23 
+169.254.0.0/16 dev if_mng scope link metric 1000 
+172.16.1.0/24 via 172.16.20.254 dev if_e1 
+172.16.20.0/24 dev if_e1 proto kernel scope link src 172.16.20.1 
+172.16.21.0/24 via 172.16.20.254 dev if_e1 
+172.17.0.0/16 dev docker0 proto kernel scope link src 172.17.0.1 linkdown 
+$ grep ^hosts /etc/nsswitch.conf
+hosts:          files mdns4_minimal [NOTFOUND=return] dns myhostname
+$ cat /etc/hosts
+127.0.0.1   localhost
+127.0.1.1   Tux23
+::1         localhost ip6-localhost ip6-loopback
+ff02::1     ip6-allnodes
+ff02::2     ip6-allrouters

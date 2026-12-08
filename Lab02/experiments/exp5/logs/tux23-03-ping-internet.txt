@@ -1,0 +1,9 @@
+$ ping -c 3 www.gnu.org
+PING www.gnu.org (209.51.188.116) 56(84) bytes of data.
+64 bytes from wildebeest1p.gnu.org (209.51.188.116): icmp_seq=1 ttl=51 time=107 ms
+64 bytes from wildebeest1p.gnu.org (209.51.188.116): icmp_seq=2 ttl=51 time=107 ms
+64 bytes from wildebeest1p.gnu.org (209.51.188.116): icmp_seq=3 ttl=51 time=107 ms
+
+--- www.gnu.org ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2243ms
+rtt min/avg/max/mdev = 106.829/106.965/107.195/0.163 ms

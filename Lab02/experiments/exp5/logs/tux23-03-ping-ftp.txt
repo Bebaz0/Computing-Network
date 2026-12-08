@@ -1,0 +1,9 @@
+$ ping -c 3 ftp.netlab.fe.up.pt
+PING ftp.netlab.fe.up.pt (172.16.1.10) 56(84) bytes of data.
+64 bytes from 172.16.1.10: icmp_seq=1 ttl=62 time=0.892 ms
+64 bytes from 172.16.1.10: icmp_seq=2 ttl=62 time=0.559 ms
+64 bytes from 172.16.1.10: icmp_seq=3 ttl=62 time=0.557 ms
+
+--- ftp.netlab.fe.up.pt ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2016ms
+rtt min/avg/max/mdev = 0.557/0.669/0.892/0.157 ms

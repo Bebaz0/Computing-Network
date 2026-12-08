@@ -1,0 +1,29 @@
+$ cat /etc/resolv.conf
+
+$ ping -c 2 ftp.netlab.fe.up.pt
+ping: ftp.netlab.fe.up.pt: Name or service not known
+
+$ echo "nameserver 10.227.20.3" | sudo -n tee /etc/resolv.conf
+nameserver 10.227.20.3
+
+$ cat /etc/resolv.conf
+nameserver 10.227.20.3
+
+$ ping -c 2 ftp.netlab.fe.up.pt
+PING ftp.netlab.fe.up.pt (172.16.1.10) 56(84) bytes of data.
+64 bytes from 172.16.1.10: icmp_seq=1 ttl=63 time=0.319 ms
+64 bytes from 172.16.1.10: icmp_seq=2 ttl=63 time=0.330 ms
+
+--- ftp.netlab.fe.up.pt ping statistics ---
+2 packets transmitted, 2 received, 0% packet loss, time 1001ms
+rtt min/avg/max/mdev = 0.319/0.324/0.330/0.005 ms
+
+$ ping -c 2 www.debian.org
+PING www.debian.org (130.89.148.77) 56(84) bytes of data.
+64 bytes from klecker-misc.debian.org (130.89.148.77): icmp_seq=1 ttl=43 time=39.5 ms
+64 bytes from klecker-misc.debian.org (130.89.148.77): icmp_seq=2 ttl=43 time=39.7 ms
+
+--- www.debian.org ping statistics ---
+2 packets transmitted, 2 received, 0% packet loss, time 1001ms
+rtt min/avg/max/mdev = 39.450/39.557/39.664/0.107 ms
+
